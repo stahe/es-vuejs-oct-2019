@@ -18,7 +18,7 @@
         <link rel="prev" href="proyecto-vuejs-07-propagacion-de-eventos-en-la-jerarquia-de-componentes.html">
       
       
-        <link rel="next" href="proyecto-vuejs-09-uso-de-un-complemento-eventbus.html">
+        <link rel="next" href="proyecto-vuejs-09-uso-de-un-plugin-eventbus.html">
       
       
         
@@ -29,7 +29,7 @@
     
     
       
-        <title>10. Proyecto [vuejs-08]: Eventos independientes de la jerarquía de componentes, ciclo de vida de los componentes - Una introducción al marco Vue.js a través de ejemplos</title>
+        <title>10. Proyecto [vuejs-08]: eventos independientes de la jerarquía de componentes, ciclo de vida de los componentes - Una introducción al marco Vue.js a través de ejemplos</title>
       
     
     
@@ -56,6 +56,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -128,7 +130,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              10. Proyecto [vuejs-08]: Eventos independientes de la jerarquía de componentes, ciclo de vida de los componentes
+              10. Proyecto [vuejs-08]: eventos independientes de la jerarquía de componentes, ciclo de vida de los componentes
             
           </span>
         </div>
@@ -330,14 +332,14 @@
   
   
     <li class="md-nav__item">
-      <a href="configuracion-de-un-entorno-de-desarrollo.html" class="md-nav__link">
+      <a href="creacion-de-un-entorno-de-trabajo.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    2. Configuración de un entorno de desarrollo
+    2. Creación de un entorno de trabajo
   
 
     
@@ -357,14 +359,14 @@
   
   
     <li class="md-nav__item">
-      <a href="proyecto-vuejs-01-conceptos-basicos.html" class="md-nav__link">
+      <a href="proyecto-vuejs-01-los-fundamentos.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    3. Proyecto [vuejs-01]: Conceptos básicos
+    3. proyecto [vuejs-01]: los fundamentos
   
 
     
@@ -384,14 +386,14 @@
   
   
     <li class="md-nav__item">
-      <a href="proyecto-vuejs-02-uso-del-marco-css-bootstrap.html" class="md-nav__link">
+      <a href="proyecto-vuejs-02-uso-del-framework-bootstrap.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4. Proyecto [vuejs-02]: Uso del marco CSS Bootstrap
+    4. Proyecto [vuejs-02]: uso del framework Bootstrap
   
 
     
@@ -418,7 +420,7 @@
   <span class="md-ellipsis">
     
   
-    5. Proyecto [vuejs-03]: Gestión de eventos
+    5. Proyecto [vuejs-03]: gestión de eventos
   
 
     
@@ -438,14 +440,14 @@
   
   
     <li class="md-nav__item">
-      <a href="proyecto-vuejs-04-directivas-v-model-v-bind-propiedades-calculadas-formulario-de-entrada.html" class="md-nav__link">
+      <a href="proyecto-vuejs-04-directivas-v-model-v-bind-atributos-calculados-formulario-de-entrada.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    6. proyecto [vuejs-04]: directivas [v-model, v-bind], propiedades calculadas, formulario de entrada
+    6. proyecto [vuejs-04]: directivas [v-model, v-bind], atributos calculados, formulario de entrada
   
 
     
@@ -472,7 +474,7 @@
   <span class="md-ellipsis">
     
   
-    7. Proyecto [vuejs-05]: directiva [v-for]
+    7. proyecto [vuejs-05]: directiva [v-for]
   
 
     
@@ -492,14 +494,14 @@
   
   
     <li class="md-nav__item">
-      <a href="proyecto-vuejs-06-diseno-de-una-vista-con-slots.html" class="md-nav__link">
+      <a href="proyecto-vuejs-06-diseno-de-una-vista-con-ranuras.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    8. proyecto [vuejs-06]: diseño de una vista con slots
+    8. proyecto [vuejs-06]: diseño de una vista con ranuras
   
 
     
@@ -526,7 +528,7 @@
   <span class="md-ellipsis">
     
   
-    9. proyecto [vuejs-07]: propagación de eventos en la jerarquía de componentes
+    9. Proyecto [vuejs-07]: propagación de eventos en la jerarquía de componentes
   
 
     
@@ -562,7 +564,7 @@
   <span class="md-ellipsis">
     
   
-    10. Proyecto [vuejs-08]: Eventos independientes de la jerarquía de componentes, ciclo de vida de los componentes
+    10. Proyecto [vuejs-08]: eventos independientes de la jerarquía de componentes, ciclo de vida de los componentes
   
 
     
@@ -580,7 +582,7 @@
   <span class="md-ellipsis">
     
   
-    10. Proyecto [vuejs-08]: Eventos independientes de la jerarquía de componentes, ciclo de vida de los componentes
+    10. Proyecto [vuejs-08]: eventos independientes de la jerarquía de componentes, ciclo de vida de los componentes
   
 
     
@@ -672,10 +674,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#107-ejecutar-el-proyecto-vuejs-08" class="md-nav__link">
+  <a href="#107-ejecucion-del-proyecto-vuejs-08" class="md-nav__link">
     <span class="md-ellipsis">
       
-        10.7. Ejecutar el proyecto [vuejs-08]
+        10.7. Ejecución del proyecto [vuejs-08]
       
     </span>
   </a>
@@ -697,14 +699,14 @@
   
   
     <li class="md-nav__item">
-      <a href="proyecto-vuejs-09-uso-de-un-complemento-eventbus.html" class="md-nav__link">
+      <a href="proyecto-vuejs-09-uso-de-un-plugin-eventbus.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    11. Proyecto [vuejs-09]: Uso de un complemento [eventBus]
+    11. Proyecto [vuejs-09]: uso de un plugin [eventBus]
   
 
     
@@ -724,14 +726,14 @@
   
   
     <li class="md-nav__item">
-      <a href="proyecto-vuejs-10-plugin-dao-solicitudes-http-asincronas.html" class="md-nav__link">
+      <a href="proyecto-vuejs-10-plugin-dao-solicitudes-asincronas-http.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    12. Proyecto [vuejs-10]: plugin [dao], solicitudes HTTP asíncronas
+    12. Proyecto [vuejs-10]: plugin [dao], solicitudes asíncronas HTTP
   
 
     
@@ -805,14 +807,14 @@
   
   
     <li class="md-nav__item">
-      <a href="proyecto-vuejs-13-actualizacion-de-un-componente-mediante-una-sesion.html" class="md-nav__link">
+      <a href="proyecto-vuejs-13-actualizacion-de-un-componente-uso-de-una-sesion.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    15. Proyecto [vuejs-13]: Actualización de un componente mediante una sesión
+    15. proyecto [vuejs-13]: actualización de un componente, uso de una sesión
   
 
     
@@ -839,7 +841,7 @@
   <span class="md-ellipsis">
     
   
-    16. Proyecto [vuejs-14]: Hacer que la sesión sea reactiva
+    16. Proyecto [vuejs-14]: hacer que la sesión sea reactiva
   
 
     
@@ -866,7 +868,7 @@
   <span class="md-ellipsis">
     
   
-    17. Proyecto [vuejs-15]: Uso del complemento [Vuex]
+    17. Proyecto [vuejs-15]: uso del complemento [Vuex]
   
 
     
@@ -913,14 +915,14 @@
   
   
     <li class="md-nav__item">
-      <a href="mejoras-en-el-cliente-de-vuejs.html" class="md-nav__link">
+      <a href="mejoras-del-cliente-vuejs.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    19. Mejoras en el cliente de Vue.js
+    19. Mejoras del cliente Vue.js
   
 
     
@@ -977,32 +979,32 @@
 
 
 
-<p><a id="refheadingtoc2480172728496130"></a></p>
-<h1 id="10-proyecto-vuejs-08-eventos-independientes-de-la-jerarquia-de-componentes-ciclo-de-vida-de-los-componentes">10. <span style="color: #365f91"><strong>Proyecto</strong> [vuejs-08]<strong>: Eventos independientes de la jerarquía de componentes, ciclo de vida de los componentes</strong></span></h1>
-<p>El proyecto <strong>[vuejs-08]</strong> muestra cómo los componentes que no están directamente vinculados en la jerarquía de componentes pueden, no obstante, comunicarse a través de eventos. La estructura de directorios del proyecto <strong>[vuejs-08]</strong> es la siguiente:</p>
-<p><img src="images/100000000000016700000192FAF13372.png" width="125" height="141" style="width:3.32cm;height:3.718cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000016700000192FAF13372.png" /></p>
-<p><a id="refheadingtoc2480192728496130"></a></p>
+<p><span id="refheadingtoc2480172728496130" name="refheadingtoc2480172728496130" class="odt-bookmark-anchor"></span></p>
+<h1 id="10-proyecto-vuejs-08-eventos-independientes-de-la-jerarquia-de-componentes-ciclo-de-vida-de-los-componentes">10. <span style="color: #365f91"><strong>Proyecto</strong> [vuejs-08]<strong>: eventos independientes de la jerarquía de componentes, ciclo de vida de los componentes</strong></span></h1>
+<p>El proyecto <strong>[vuejs-08]</strong> muestra cómo los componentes que no están directamente relacionados en la jerarquía de componentes pueden, no obstante, comunicarse a través de eventos. El árbol del proyecto <strong>[vuejs-08]</strong> es el siguiente:</p>
+<p><img src="images/100000000000016700000192FAF13372.png" width="125" height="141" style="width:3.32cm;height:3.722cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000016700000192FAF13372.png" /></p>
+<p><span id="refheadingtoc2480192728496130" name="refheadingtoc2480192728496130" class="odt-bookmark-anchor"></span></p>
 <h2 id="101-el-script-principal-mainjs">10.1. <span style="color: #4f81bd"><strong>El script principal</strong> [main.js]</span></h2>
 <p>El script <strong>[main.js]</strong> sigue siendo el mismo que en los ejemplos anteriores.</p>
-<p><a id="refheadingtoc2480212728496130"></a></p>
+<p><span id="refheadingtoc2480212728496130" name="refheadingtoc2480212728496130" class="odt-bookmark-anchor"></span></p>
 <h2 id="102-el-script-even-busjs">10.2. <span style="color: #4f81bd">El script [even-bus.js]</span></h2>
-<p>El script <strong>[event-bus.js]</strong> es la herramienta que utilizaremos para emitir y escuchar eventos:</p>
+<p>El script <strong>[event-bus.js]</strong> es la herramienta que vamos a utilizar para emitir y escuchar eventos:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> Vue </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#a31515">&#x27;vue&#x27;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">const</span><span style="color:#000000"> eventBus = </span><span style="color:#0000ff">new</span><span style="color:#000000"> Vue();</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">export</span><span style="color:#000000"> </span><span style="color:#0000ff">default</span><span style="color:#000000"> eventBus;</span></span></span>
 </code></pre></div>
 
-<p>El script <strong>[event-bus]</strong> simplemente crea una instancia de la clase <strong>[Vue]</strong> (líneas 1–2) y la exporta (línea 3). La clase <strong>[Vue]</strong> tiene dos métodos para gestionar eventos:</p>
+<p>El script <strong>[event-bus]</strong> se limita a crear una instancia de la clase <strong>[Vue]</strong> (líneas 1-2) y a exportarla (línea 3). La clase <strong>[Vue]</strong> dispone de dos métodos para gestionar los eventos:</p>
 <ul>
-  <li><b>[Vue].$emit(name, data)</b>: permite emitir un evento denominado <b>[name] </b>asociado a los datos <b>[data]</b>;
+  <li><b>[Vue].$emit(nombre, dato)</b>: permite emitir un evento denominado <b>[nom] </b>y asociado al dato <b>[donnée]</b>;
   </li>
-  <li><b>[Vue].$on(name, fn)</b>: permite interceptar el evento denominado <b>[name] </b>y procesarlo mediante la función <b>[fn]</b>. La función <b>[fn] </b>recibirá como parámetro los datos <b>[data] </b>asociados al evento por parte de su emisor;
+  <li><b>[Vue].$on(nombre, fn)</b>: permite interceptar el evento denominado <b>[nom] </b>y hacer que sea procesado por la función <b>[fn]</b>. La función <b>[fn] </b>recibirá como parámetro el dato <b>[donnée] </b>asociado al evento por su emisor;
   </li>
 </ul>
 
-<p>Este manejo de eventos no está vinculado a la jerarquía de componentes. Los componentes que deseen comunicarse de esta manera simplemente deben utilizar <strong>la misma instancia</strong> de la clase <strong>[View]</strong> para emitir/escuchar eventos. En nuestro ejemplo, utilizaremos la instancia <strong>[eventBus]</strong> definida por el script anterior <strong>[event-bus.js]</strong>.</p>
-<p><a id="refheadingtoc2480232728496130"></a></p>
+<p>Esta gestión de eventos no está vinculada a la jerarquía de componentes. Basta con que los componentes que deseen comunicarse de esta manera utilicen <strong>la misma instancia</strong> de la clase <strong>[Vue]</strong> para emitir/escuchar los eventos. En nuestro ejemplo, utilizaremos la instancia <strong>[eventBus]</strong> definida por el script <strong>[event-bus.js]</strong> anterior.</p>
+<p><span id="refheadingtoc2480232728496130" name="refheadingtoc2480232728496130" class="odt-bookmark-anchor"></span></p>
 <h2 id="103-la-vista-principal-appvue">10.3. <span style="color: #4f81bd"><strong>La vista principal</strong> [App.vue]</span></h2>
 <p>El código de la vista principal <strong>[App]</strong> es el siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
@@ -1012,21 +1014,21 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#0000ff">&lt;</span><span style="color:#800000">b-alert</span><span style="color:#000000"> </span><span style="color:#ff0000">show</span><span style="color:#000000"> </span><span style="color:#ff0000">variant</span><span style="color:#0000ff">=&quot;success&quot;</span><span style="color:#000000"> </span><span style="color:#ff0000">align</span><span style="color:#0000ff">=&quot;center&quot;&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">&lt;</span><span style="color:#800000">h4</span><span style="color:#0000ff">&gt;</span><span style="font-weight:bold;color:#000000">[vuejs-08]</span><span style="color:#000000"> : événements indépendants de la hiérarchie des composants, cycle de vie des composants</span><span style="color:#0000ff">&lt;/</span><span style="color:#800000">h4</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#0000ff">&lt;/</span><span style="color:#800000">b-alert</span><span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">&lt;!-- les trois composants qui communiquent par évt --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">&lt;!-- los tres componentes que se comunican mediante eventos --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#0000ff">&lt;</span><span style="color:#800000">Component1</span><span style="color:#000000"> </span><span style="color:#0000ff">/&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#0000ff">&lt;</span><span style="color:#800000">Component3</span><span style="color:#000000"> </span><span style="color:#0000ff">/&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#0000ff">&lt;</span><span style="color:#800000">Component2</span><span style="color:#000000"> </span><span style="color:#0000ff">/&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">&lt;/</span><span style="color:#800000">b-card</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">&lt;/</span><span style="color:#800000">div</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;/</span><span style="color:#800000">template</span><span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span><span style="color:#800000">script</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">import</span><span style="color:#000000"> Component1 </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#a31515">&quot;./components/Component1&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">import</span><span style="color:#000000"> Component2 </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#a31515">&quot;./components/Component2&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">import</span><span style="color:#000000"> Component3 </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#a31515">&quot;./components/Component3&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">export</span><span style="color:#000000"> </span><span style="color:#0000ff">default</span><span style="color:#000000"> {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    name: </span><span style="color:#a31515">&quot;app&quot;</span><span style="color:#000000">,</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// composants</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// componentes</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    components: {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      Component1,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      Component2,</span></span>
@@ -1037,10 +1039,11 @@
 </code></pre></div>
 
 <ul>
-  <li>líneas 8–10: la vista principal <b>[App] </b>utiliza tres componentes <b>[Component1, Component2, Component3] </b>que se comunicarán a través de eventos. Los tres componentes se encuentran en el mismo nivel dentro de la vista<b> [App]</b>. Además, no habrá ninguna relación jerárquica entre ellos;
+  <li>líneas 8-10: la vista principal <b>[App] </b>utiliza tres componentes <b>[Component1, Component2, Component3] </b>que se comunicarán mediante eventos. Los tres componentes se encuentran al mismo nivel en la vista <b>[App]</b>. Además, no habrá relación jerárquica entre ellos;
   </li>
 </ul>
-<p><a id="refheadingtoc2480252728496130"></a></p>
+
+<p><span id="refheadingtoc2480252728496130" name="refheadingtoc2480252728496130" class="odt-bookmark-anchor"></span></p>
 <h2 id="104-el-componente-component1">10.4. <span style="color: #4f81bd"><strong>El componente</strong> [Component1]</span></h2>
 <p>El código del componente <strong>[Component1]</strong> es el siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
@@ -1053,30 +1056,30 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">&lt;/</span><span style="color:#800000">b-col</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">&lt;/</span><span style="color:#800000">b-row</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;/</span><span style="color:#800000">template</span><span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span><span style="color:#800000">script</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">import</span><span style="color:#000000"> eventBus </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#a31515">&quot;../event-bus.js&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">export</span><span style="color:#000000"> </span><span style="color:#0000ff">default</span><span style="color:#000000"> {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    name: </span><span style="color:#a31515">&quot;component1&quot;</span><span style="color:#000000">,</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// état du composant</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// estado del componente</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    data() {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#0000ff">return</span><span style="color:#000000"> {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        data: </span><span style="color:#a31515">&quot;&quot;</span><span style="color:#000000">,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        showMsg: </span><span style="color:#0000ff">false</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      };</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    },</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// méthodes de gestion des évts</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// métodos de gestión de eventos</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    methods: {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// gestion de l&#x27;evt [someEvent]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// gestión del evento [someEvent]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      doSomething(data) {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">this</span><span style="color:#000000">.data = data;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">this</span><span style="color:#000000">.showMsg = </span><span style="color:#0000ff">true</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    },</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// gestion du cycle de vie du composant</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// évt [created] - le composant a été créé</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// gestión del ciclo de vida del componente</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// evento [created]: se ha creado el componente</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    created() {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// écoute de l&#x27;évt [someEvent]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// escucha del evento [someEvent]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      eventBus.$on(</span><span style="color:#a31515">&quot;someEvent&quot;</span><span style="color:#000000">, </span><span style="color:#0000ff">this</span><span style="color:#000000">.doSomething);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  };</span></span>
@@ -1085,20 +1088,21 @@
 
 <p><strong>Comentarios</strong></p>
 <ul>
-  <li>Líneas 4–6: Una alerta que muestra los datos <b>[data] </b>de la línea 18. Estos datos serán inicializados por el controlador de eventos <b>[doSomething] </b>de la línea 25. Este controlador se activa al recibir el evento<b> [someEvent] </b>(línea 34). La alerta se muestra en función del valor del atributo<b> [showMsg] </b>de la línea 19. Este atributo también lo establece el controlador de eventos<b> [doSomething] </b>de la línea 25;
+  <li>líneas 4-6: una alerta que muestra el dato <b>[data] </b>de la línea 18. Este dato será inicializado por el gestor de eventos <b> [doSomething] </b>de la línea 25. Este gestor se activa al recibir el evento <b>[someEvent] </b>(línea 34). La alerta se muestra en función del valor del atributo <b>[showMsg] </b>de la línea 19. Este atributo también es establecido por el gestor de eventos <b> [doSomething] </b>de la línea 25;
   </li>
-  <li>línea 32: la función<b> [created] </b>es un controlador de eventos. Gestiona el evento<b> [created]</b>, un evento emitido durante el ciclo de vida del componente. Hay otros <b>[beforeCreate, created, beforeMount, mounted, beforeUpdate, updated, beforeDestroy, destroyed]</b>. El evento<b> [created] </b>se emite cuando se ha creado el componente;
+  <li>línea 32: la función <b>[created] </b>es un gestor de eventos. Gestiona el evento <b>[created]</b>, un evento emitido durante el ciclo de vida del componente. Existen otros, como <b>[beforeCreate, created, beforeMount, mounted, beforeUpdate, updated, beforeDestroy, destroyed]</b>. El evento <b>[created] </b>se emite cuando se ha creado el componente;
   </li>
-  <li>línea 12: se importa la instancia<b> [eventBus] </b>de la clase<b> [Vue]</b>;
+  <li>línea 12: se importa la instancia <b>[eventBus] </b>de la clase <b>[Vue]</b>;
   </li>
-  <li>línea 34: se utiliza para escuchar el evento<b> [someEvent]</b>. Cuando se produce este evento, se llama al método<b> [doSomething] </b>de la línea 25;
+  <li>línea 34: se utiliza para escuchar el evento <b>[someEvent]</b>. Cuando este se produce, se invoca el método <b>[doSomething] </b>de la línea 25;
   </li>
-  <li>línea 25: el método<b> [doSomething] </b>recibe los datos que el emisor del evento<b> [someEvent] </b>asocia al evento como parámetro<b> [data]</b>;
+  <li>línea 25: el método <b>[doSomething] </b>recibe como parámetro <b>[data] </b>los datos que el emisor del evento <b>[someEvent] </b>ha asociado al evento;
   </li>
-  <li>líneas 26–27: se actualiza el estado del componente para que la alerta de las líneas 4–6 muestre los datos recibidos;
+  <li>líneas 26-27: se modifica el estado del componente para que la alerta de las líneas 4-6 muestre los datos recibidos;
   </li>
 </ul>
-<p><a id="refheadingtoc2480272728496130"></a></p>
+
+<p><span id="refheadingtoc2480272728496130" name="refheadingtoc2480272728496130" class="odt-bookmark-anchor"></span></p>
 <h2 id="105-el-componente-component2">10.5. <span style="color: #4f81bd"><strong>El componente</strong> [Component2]</span></h2>
 <p>El componente <strong>[Component2]</strong> es el siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
@@ -1112,7 +1116,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">import</span><span style="color:#000000"> eventBus </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#a31515">&#x27;../event-bus.js&#x27;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">export</span><span style="color:#000000"> </span><span style="color:#0000ff">default</span><span style="color:#000000"> {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    name: </span><span style="color:#a31515">&quot;component2&quot;</span><span style="color:#000000">,</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// méthodes de gestion des évts</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// métodos de gestión de eventos</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    methods: {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      createEvent() {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        eventBus.$emit(</span><span style="color:#a31515">&quot;someEvent&quot;</span><span style="color:#000000">, { x: 2, y: 4 })</span></span></span>
@@ -1124,14 +1128,15 @@
 
 <p><strong>Comentarios</strong></p>
 <ul>
-  <li>línea 3: un botón para crear un evento. Cuando el usuario hace clic en este botón, se llama al método<b> [createEvent] </b>de la línea 13;
+  <li>línea 3: un botón para crear un evento. Cuando el usuario hace clic en este botón, se llama al método <b>[createEvent] </b>de la línea 13;
   </li>
-  <li>línea 8: se importa la instancia<b> [eventBus] </b>definida por el script<b> [event-bus.js]</b>;
+  <li>línea 8: se importa la instancia <b>[eventBus] </b>definida por el script <b>[event-bus.js]</b>;
   </li>
-  <li>línea 14: esta instancia se utiliza para emitir un evento denominado <b>[someEvent] </b>asociado a los datos <b>[{ x: 2, y: 4 }]</b>. En definitiva, cuando el usuario hace clic en el botón de la línea 3, se emite el evento<b> [someEvent]</b>. Si recordamos la definición de <b>[Component1]</b>, este interceptará dicho evento;
+  <li>línea 14: esta instancia se utiliza para emitir un evento denominado <b>[someEvent] </b>asociado al dato <b>[{ x: 2, y: 4 }]</b>. Finalmente,  cuando el usuario hace clic en el botón de la línea 3, se emite el evento <b>[someEvent]</b>. Si recordamos la definición de <b>[Component1]</b>, este interceptará dicho evento;
   </li>
 </ul>
-<p><a id="refheadingtoc2480292728496130"></a></p>
+
+<p><span id="refheadingtoc2480292728496130" name="refheadingtoc2480292728496130" class="odt-bookmark-anchor"></span></p>
 <h2 id="106-el-componente-component3">10.6. <span style="color: #4f81bd"><strong>El componente</strong> [Component3]</span></h2>
 <p>El código de este componente es el siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
@@ -1143,12 +1148,12 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">&lt;/</span><span style="color:#800000">b-col</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">&lt;/</span><span style="color:#800000">b-row</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;/</span><span style="color:#800000">template</span><span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span><span style="color:#800000">script</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">import</span><span style="color:#000000"> eventBus </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#a31515">&quot;../event-bus.js&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">export</span><span style="color:#000000"> </span><span style="color:#0000ff">default</span><span style="color:#000000"> {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    name: </span><span style="color:#a31515">&quot;component3&quot;</span><span style="color:#000000">,</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// état du composant</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// estado del componente</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    data() {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#0000ff">return</span><span style="color:#000000"> {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        data: </span><span style="color:#a31515">&quot;&quot;</span><span style="color:#000000">,</span></span></span>
@@ -1156,28 +1161,28 @@
 <span class="odt-code-line"><span class="odt-code-line-content">      };</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    },</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    methods: {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// gestion de l&#x27;evt [someEvent]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// gestión del evento [someEvent]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      doSomething(data) {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">this</span><span style="color:#000000">.data = data;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">this</span><span style="color:#000000">.showMsg = </span><span style="color:#0000ff">true</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    },</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// gestion du cycle de vie du composant</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// évt [created] - le composant a été créé</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// gestión del ciclo de vida del componente</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// evento [created]: se ha creado el componente</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    created() {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// écoute de l&#x27;évt [someEvent]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// escucha del evento [someEvent]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      eventBus.$on(</span><span style="color:#a31515">&quot;someEvent&quot;</span><span style="color:#000000">, </span><span style="color:#0000ff">this</span><span style="color:#000000">.doSomething);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  };</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;/</span><span style="color:#800000">script</span><span style="color:#0000ff">&gt;</span></span></span>
 </code></pre></div>
 
-<p><strong>[Component3]</strong> es un clon de <strong>[Component1]</strong>. Solo está ahí para demostrar que un evento puede ser interceptado por varios componentes.</p>
-<p><a id="refheadingtoc2480312728496130"></a></p>
-<h2 id="107-ejecutar-el-proyecto-vuejs-08">10.7. <span style="color: #4f81bd"><strong>Ejecutar el proyecto</strong> [vuejs-08]</span></h2>
-<p><img src="images/10000000000006E8000001E1C0B10DC1.png" width="530" height="144" style="width:14.032cm;height:3.819cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000006E8000001E1C0B10DC1.png" /></p>
-<p><img src="images/10000000000008EF0000020CB783A00E.png" width="572" height="131" style="width:15.131cm;height:3.468cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000008EF0000020CB783A00E.png" /></p>
-<p><img src="images/10000000000008F90000031262494467.png" width="574" height="196" style="width:15.191cm;height:5.198cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000008F90000031262494467.png" /></p>
+<p><strong>[Component3]</strong> es un clon de <strong>[Component1]</strong>. Solo está ahí para mostrar que un evento puede ser interceptado por varios componentes.</p>
+<p><span id="refheadingtoc2480312728496130" name="refheadingtoc2480312728496130" class="odt-bookmark-anchor"></span></p>
+<h2 id="107-ejecucion-del-proyecto-vuejs-08">10.7. <span style="color: #4f81bd"><strong>Ejecución del proyecto</strong> [vuejs-08]</span></h2>
+<p><img src="images/10000000000006E8000001E1C0B10DC1.png" width="530" height="144" style="width:14.032cm;height:3.821cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000006E8000001E1C0B10DC1.png" /></p>
+<p><img src="images/10000000000008EF0000020CB783A00E.png" width="572" height="131" style="width:15.131cm;height:3.47cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000008EF0000020CB783A00E.png" /></p>
+<p><img src="images/10000000000008F90000031262494467.png" width="574" height="197" style="width:15.191cm;height:5.202cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000008F90000031262494467.png" /></p>
 
 
 

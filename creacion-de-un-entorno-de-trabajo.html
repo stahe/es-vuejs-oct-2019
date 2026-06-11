@@ -12,13 +12,13 @@
         <meta name="author" content="Serge Tahé">
       
       
-        <link rel="canonical" href="https://stahe.github.io/es-vuejs-oct-2019/configuracion-de-un-entorno-de-desarrollo.html">
+        <link rel="canonical" href="https://stahe.github.io/es-vuejs-oct-2019/creacion-de-un-entorno-de-trabajo.html">
       
       
         <link rel="prev" href="introduccion-al-marco-vuejs.html">
       
       
-        <link rel="next" href="proyecto-vuejs-01-conceptos-basicos.html">
+        <link rel="next" href="proyecto-vuejs-01-los-fundamentos.html">
       
       
         
@@ -29,7 +29,7 @@
     
     
       
-        <title>2. Configuración de un entorno de desarrollo - Una introducción al marco Vue.js a través de ejemplos</title>
+        <title>2. Creación de un entorno de trabajo - Una introducción al marco Vue.js a través de ejemplos</title>
       
     
     
@@ -56,6 +56,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -92,7 +94,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#2-configuracion-de-un-entorno-de-desarrollo" class="md-skip">
+        <a href="#2-creacion-de-un-entorno-de-trabajo" class="md-skip">
           Skip to content
         </a>
       
@@ -128,7 +130,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              2. Configuración de un entorno de desarrollo
+              2. Creación de un entorno de trabajo
             
           </span>
         </div>
@@ -339,14 +341,14 @@
         
       
       
-      <a href="configuracion-de-un-entorno-de-desarrollo.html" class="md-nav__link md-nav__link--active">
+      <a href="creacion-de-un-entorno-de-trabajo.html" class="md-nav__link md-nav__link--active">
         
   
   
   <span class="md-ellipsis">
     
   
-    2. Configuración de un entorno de desarrollo
+    2. Creación de un entorno de trabajo
   
 
     
@@ -367,14 +369,14 @@
   
   
     <li class="md-nav__item">
-      <a href="proyecto-vuejs-01-conceptos-basicos.html" class="md-nav__link">
+      <a href="proyecto-vuejs-01-los-fundamentos.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    3. Proyecto [vuejs-01]: Conceptos básicos
+    3. proyecto [vuejs-01]: los fundamentos
   
 
     
@@ -394,14 +396,14 @@
   
   
     <li class="md-nav__item">
-      <a href="proyecto-vuejs-02-uso-del-marco-css-bootstrap.html" class="md-nav__link">
+      <a href="proyecto-vuejs-02-uso-del-framework-bootstrap.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4. Proyecto [vuejs-02]: Uso del marco CSS Bootstrap
+    4. Proyecto [vuejs-02]: uso del framework Bootstrap
   
 
     
@@ -428,7 +430,7 @@
   <span class="md-ellipsis">
     
   
-    5. Proyecto [vuejs-03]: Gestión de eventos
+    5. Proyecto [vuejs-03]: gestión de eventos
   
 
     
@@ -448,14 +450,14 @@
   
   
     <li class="md-nav__item">
-      <a href="proyecto-vuejs-04-directivas-v-model-v-bind-propiedades-calculadas-formulario-de-entrada.html" class="md-nav__link">
+      <a href="proyecto-vuejs-04-directivas-v-model-v-bind-atributos-calculados-formulario-de-entrada.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    6. proyecto [vuejs-04]: directivas [v-model, v-bind], propiedades calculadas, formulario de entrada
+    6. proyecto [vuejs-04]: directivas [v-model, v-bind], atributos calculados, formulario de entrada
   
 
     
@@ -482,7 +484,7 @@
   <span class="md-ellipsis">
     
   
-    7. Proyecto [vuejs-05]: directiva [v-for]
+    7. proyecto [vuejs-05]: directiva [v-for]
   
 
     
@@ -502,14 +504,14 @@
   
   
     <li class="md-nav__item">
-      <a href="proyecto-vuejs-06-diseno-de-una-vista-con-slots.html" class="md-nav__link">
+      <a href="proyecto-vuejs-06-diseno-de-una-vista-con-ranuras.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    8. proyecto [vuejs-06]: diseño de una vista con slots
+    8. proyecto [vuejs-06]: diseño de una vista con ranuras
   
 
     
@@ -536,7 +538,7 @@
   <span class="md-ellipsis">
     
   
-    9. proyecto [vuejs-07]: propagación de eventos en la jerarquía de componentes
+    9. Proyecto [vuejs-07]: propagación de eventos en la jerarquía de componentes
   
 
     
@@ -563,7 +565,7 @@
   <span class="md-ellipsis">
     
   
-    10. Proyecto [vuejs-08]: Eventos independientes de la jerarquía de componentes, ciclo de vida de los componentes
+    10. Proyecto [vuejs-08]: eventos independientes de la jerarquía de componentes, ciclo de vida de los componentes
   
 
     
@@ -583,14 +585,14 @@
   
   
     <li class="md-nav__item">
-      <a href="proyecto-vuejs-09-uso-de-un-complemento-eventbus.html" class="md-nav__link">
+      <a href="proyecto-vuejs-09-uso-de-un-plugin-eventbus.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    11. Proyecto [vuejs-09]: Uso de un complemento [eventBus]
+    11. Proyecto [vuejs-09]: uso de un plugin [eventBus]
   
 
     
@@ -610,14 +612,14 @@
   
   
     <li class="md-nav__item">
-      <a href="proyecto-vuejs-10-plugin-dao-solicitudes-http-asincronas.html" class="md-nav__link">
+      <a href="proyecto-vuejs-10-plugin-dao-solicitudes-asincronas-http.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    12. Proyecto [vuejs-10]: plugin [dao], solicitudes HTTP asíncronas
+    12. Proyecto [vuejs-10]: plugin [dao], solicitudes asíncronas HTTP
   
 
     
@@ -691,14 +693,14 @@
   
   
     <li class="md-nav__item">
-      <a href="proyecto-vuejs-13-actualizacion-de-un-componente-mediante-una-sesion.html" class="md-nav__link">
+      <a href="proyecto-vuejs-13-actualizacion-de-un-componente-uso-de-una-sesion.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    15. Proyecto [vuejs-13]: Actualización de un componente mediante una sesión
+    15. proyecto [vuejs-13]: actualización de un componente, uso de una sesión
   
 
     
@@ -725,7 +727,7 @@
   <span class="md-ellipsis">
     
   
-    16. Proyecto [vuejs-14]: Hacer que la sesión sea reactiva
+    16. Proyecto [vuejs-14]: hacer que la sesión sea reactiva
   
 
     
@@ -752,7 +754,7 @@
   <span class="md-ellipsis">
     
   
-    17. Proyecto [vuejs-15]: Uso del complemento [Vuex]
+    17. Proyecto [vuejs-15]: uso del complemento [Vuex]
   
 
     
@@ -799,14 +801,14 @@
   
   
     <li class="md-nav__item">
-      <a href="mejoras-en-el-cliente-de-vuejs.html" class="md-nav__link">
+      <a href="mejoras-del-cliente-vuejs.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    19. Mejoras en el cliente de Vue.js
+    19. Mejoras del cliente Vue.js
   
 
     
@@ -863,45 +865,45 @@
 
 
 
-<p><a id="refheadingtoc225454640539168"></a></p>
-<h1 id="2-configuracion-de-un-entorno-de-desarrollo">2. <span style="color: #365f91">Configuración de un entorno de desarrollo</span></h1>
-<p>Estamos utilizando el entorno de desarrollo detallado en el documento [2]:</p>
+<p><span id="refheadingtoc225454640539168" name="refheadingtoc225454640539168" class="odt-bookmark-anchor"></span></p>
+<h1 id="2-creacion-de-un-entorno-de-trabajo">2. <span style="color: #365f91">Creación de un entorno de trabajo</span></h1>
+<p>Retomamos el entorno de trabajo detallado en el documento [2]:</p>
 <ul>
-  <li>Visual Studio Code (VSCode) para escribir código JavaScript;
+  <li>Visual Studio Code (VSCode) para escribir los códigos JavaScript;
   </li>
-  <li><b>[node.js] </b>para ejecutarlo;
+  <li><b>[node.js] </b>para ejecutarlos;
   </li>
-  <li><b>[npm] </b>para descargar e instalar las bibliotecas de JavaScript que necesitaremos;
+  <li><b>[npm] </b>para descargar e instalar las bibliotecas JavaScript que necesitaremos;
   </li>
 </ul>
 
 <p>Creamos un entorno de trabajo en <strong>[VSCode]</strong>:</p>
-<p><img src="images/10000000000007180000016F1B193B93.png" width="636" height="128" style="width:16.82cm;height:3.399cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000007180000016F1B193B93.png" /></p>
+<p><img src="images/10000000000007180000016F1B193B93.png" width="636" height="129" style="width:16.82cm;height:3.403cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000007180000016F1B193B93.png" /></p>
 <ul>
-  <li>En <b>[1-5]</b>, abrimos una carpeta<b> [vuejs] </b>vacía en <b>[VSCode]</b>;
+  <li>en <b>[1-5]</b>, abrimos una carpeta <b>[vuejs] </b>vacía en <b>[VSCode]</b>;
   </li>
 </ul>
 
 <p><img src="images/10000000000007C30000010B752D2E42.png" width="636" height="85" style="width:16.82cm;height:2.26cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000007C30000010B752D2E42.png" /></p>
 <ul>
-  <li>En <b>[8-10]</b>, instalamos la dependencia<b> [@vue/cli]</b>, que nos permitirá inicializar un proyecto<b> [Vue.js]</b>. Esta dependencia incluye un gran número de paquetes (varios cientos);
+  <li>en <b>[8-10]</b>, instalamos la dependencia <b>[@vue/cli] </b>que nos permitirá inicializar un proyecto <b>[vue.js]</b>. Esta dependencia conlleva un gran número de paquetes (varios cientos);
   </li>
 </ul>
 
-<p>En la misma terminal, escribimos el comando <strong>[vue create .],</strong> que crea un proyecto <strong>[Vue.js]</strong> en el directorio actual (.):</p>
-<p><img src="images/100000000000076500000133CEB6CD5E.png" width="636" height="103" style="width:16.82cm;height:2.729cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000076500000133CEB6CD5E.png" /></p>
+<p>En el mismo terminal, a continuación se escribe el comando <strong>[vue create .],</strong> que solicita crear un proyecto <strong>[vue.js]</strong> en la carpeta actual (.):</p>
+<p><img src="images/100000000000076500000133CEB6CD5E.png" width="636" height="103" style="width:16.82cm;height:2.722cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000076500000133CEB6CD5E.png" /></p>
 <ul>
-  <li>En <b>[13]</b>, comienza una serie de preguntas para configurar el proyecto;
+  <li>en <b>[13]</b>, comienza una serie de preguntas que sirven para configurar el proyecto;
   </li>
 </ul>
 
-<p><img src="images/10000000000001C7000001FE8A3A4F63.png" width="159" height="178" style="width:4.21cm;height:4.718cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001C7000001FE8A3A4F63.png" /></p>
+<p><img src="images/10000000000001C7000001FE8A3A4F63.png" width="159" height="178" style="width:4.21cm;height:4.72cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001C7000001FE8A3A4F63.png" /></p>
 <ul>
-  <li>Una vez respondidas todas las preguntas, se descargan nuevos paquetes y se genera un proyecto en el directorio actual <b>[14]</b>.
+  <li>una vez respondidas todas las preguntas,  se descargan nuevos paquetes y se genera un proyecto en la carpeta actual <b>[14]</b>.
   </li>
 </ul>
 
-<p>Echemos un vistazo a lo que se ha generado. El archivo <strong>[package.json]</strong> es el siguiente:</p>
+<p>Veamos qué se ha generado. El archivo <strong>[package.json]</strong> es el siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-vbscript">
 <span class="odt-code-line"><span class="odt-code-line-content">{</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#2e75b6">&quot;name&quot;</span><span style="color:#000000">: </span><span style="color:#a31515">&quot;vuejs&quot;</span><span style="color:#000000">,</span></span></span>
@@ -958,82 +960,108 @@
 
 <p><strong>Comentarios</strong></p>
 <ul>
-  <li>líneas 14–22: Entre las dependencias necesarias para el desarrollo, vemos referencias a las dos herramientas <b>[eslint, babel] </b>ya utilizadas en los dos capítulos anteriores. A estas se añaden plugins para estas dos herramientas destinados a su uso dentro de <b>[vue.js]</b>;
+  <li>líneas 14-22: entre las dependencias necesarias para el desarrollo se observan referencias a las dos herramientas <b>[eslint, babel] </b>que ya se utilizaron en los dos capítulos anteriores. A ellas se suman los complementos de estas dos herramientas destinados a su uso dentro de <b>[vue.js]</b>;
   </li>
-  <li>línea 34: el paquete<b> [babel-eslint] </b>se encargará de la transpilación de ES6 a ES5 del código JavaScript;
+  <li>línea 34: es el paquete <b>[babel-eslint] </b>el que llevará a cabo la transpilación de ES6 a ES5 de los códigos jS;
   </li>
-  <li>líneas 5–9: se han creado tres tareas<b> [npm]</b>:
+  <li>líneas 5-9: se han creado tres tareas <b>[npm]</b>:
     <ul>
-      <li><b>[build]</b>: se utiliza para compilar la versión del proyecto lista para producción;
+      <li><b>[build]</b>: sirve para construir la versión compilada del proyecto lista para entrar en producción;
       </li>
-      <li><b>[serve]</b>: ejecuta el proyecto en un servidor web. Esta herramienta se utiliza para realizar pruebas durante el desarrollo. Al igual que con <b>[webpack-dev-server]</b>, la modificación del código fuente del proyecto activa automáticamente la recompilación del proyecto y su recarga por parte del servidor web;
+      <li><b>[serve]</b>: ejecuta el proyecto en un servidor web. Con esta herramienta se realizan las pruebas durante el desarrollo. Al igual que con <b>[webpack-dev-server]</b>, cualquier modificación del código fuente del proyecto provoca automáticamente la recompilación del proyecto y su recarga por parte del servidor web;
       </li>
-      <li><b>[lint]</b>: se utiliza para analizar el código JavaScript y generar informes. No utilizaremos esta herramienta aquí;
+      <li><b>[lint]</b>: sirve para analizar los códigos jS y genera informes. No utilizaremos esta herramienta aquí;
       </li>
     </ul>
   </li>
 </ul>
 
 <p>Se ha generado un archivo <strong>[README.md]</strong> con el siguiente contenido:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-markdown">
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008000"># vuejs</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008000">## Project setup</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">```</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">npm install</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">```</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008000">### Compiles and hot-reloads for development</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">```</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">npm run serve</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">```</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008000">### Compiles and minifies for production</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">```</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">npm run build</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">```</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008000">### Run your tests</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">```</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">npm run test</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">```</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008000">### Lints and fixes files</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">```</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">npm run lint</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">```</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008000">### Customize configuration</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">See </span><span style="color:#a31515">[Configuration Reference]</span><span style="color:#000000">(https://cli.vuejs.org/config/).</span></span></span>
-</code></pre></div>
-
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1"> 1</a></span>
+<span class="normal"><a href="#__codelineno-0-2"> 2</a></span>
+<span class="normal"><a href="#__codelineno-0-3"> 3</a></span>
+<span class="normal"><a href="#__codelineno-0-4"> 4</a></span>
+<span class="normal"><a href="#__codelineno-0-5"> 5</a></span>
+<span class="normal"><a href="#__codelineno-0-6"> 6</a></span>
+<span class="normal"><a href="#__codelineno-0-7"> 7</a></span>
+<span class="normal"><a href="#__codelineno-0-8"> 8</a></span>
+<span class="normal"><a href="#__codelineno-0-9"> 9</a></span>
+<span class="normal"><a href="#__codelineno-0-10">10</a></span>
+<span class="normal"><a href="#__codelineno-0-11">11</a></span>
+<span class="normal"><a href="#__codelineno-0-12">12</a></span>
+<span class="normal"><a href="#__codelineno-0-13">13</a></span>
+<span class="normal"><a href="#__codelineno-0-14">14</a></span>
+<span class="normal"><a href="#__codelineno-0-15">15</a></span>
+<span class="normal"><a href="#__codelineno-0-16">16</a></span>
+<span class="normal"><a href="#__codelineno-0-17">17</a></span>
+<span class="normal"><a href="#__codelineno-0-18">18</a></span>
+<span class="normal"><a href="#__codelineno-0-19">19</a></span>
+<span class="normal"><a href="#__codelineno-0-20">20</a></span>
+<span class="normal"><a href="#__codelineno-0-21">21</a></span>
+<span class="normal"><a href="#__codelineno-0-22">22</a></span>
+<span class="normal"><a href="#__codelineno-0-23">23</a></span>
+<span class="normal"><a href="#__codelineno-0-24">24</a></span>
+<span class="normal"><a href="#__codelineno-0-25">25</a></span>
+<span class="normal"><a href="#__codelineno-0-26">26</a></span>
+<span class="normal"><a href="#__codelineno-0-27">27</a></span>
+<span class="normal"><a href="#__codelineno-0-28">28</a></span>
+<span class="normal"><a href="#__codelineno-0-29">29</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="gh"># vuejs</span>
+<a id="__codelineno-0-2" name="__codelineno-0-2"></a>
+<a id="__codelineno-0-3" name="__codelineno-0-3"></a><span class="gu">## Configuración del proyecto</span>
+<a id="__codelineno-0-4" name="__codelineno-0-4"></a><span class="sb">```</span>
+<a id="__codelineno-0-5" name="__codelineno-0-5"></a><span class="sb">npm install</span>
+<a id="__codelineno-0-6" name="__codelineno-0-6"></a><span class="sb">```</span>
+<a id="__codelineno-0-7" name="__codelineno-0-7"></a>
+<a id="__codelineno-0-8" name="__codelineno-0-8"></a><span class="gu">### Compila y recarga en caliente para desarrollo</span>
+<a id="__codelineno-0-9" name="__codelineno-0-9"></a><span class="sb">```</span>
+<a id="__codelineno-0-10" name="__codelineno-0-10"></a><span class="sb">npm run serve</span>
+<a id="__codelineno-0-11" name="__codelineno-0-11"></a><span class="sb">```</span>
+<a id="__codelineno-0-12" name="__codelineno-0-12"></a>
+<a id="__codelineno-0-13" name="__codelineno-0-13"></a><span class="gu">### Compilaciones y minificación para producción</span>
+<a id="__codelineno-0-14" name="__codelineno-0-14"></a><span class="sb">```</span>
+<a id="__codelineno-0-15" name="__codelineno-0-15"></a><span class="sb">npm run build</span>
+<a id="__codelineno-0-16" name="__codelineno-0-16"></a><span class="sb">```</span>
+<a id="__codelineno-0-17" name="__codelineno-0-17"></a>
+<a id="__codelineno-0-18" name="__codelineno-0-18"></a><span class="gu">### Ejecuta tus pruebas</span>
+<a id="__codelineno-0-19" name="__codelineno-0-19"></a><span class="sb">```</span>
+<a id="__codelineno-0-20" name="__codelineno-0-20"></a><span class="sb">npm run test</span>
+<a id="__codelineno-0-21" name="__codelineno-0-21"></a><span class="sb">```</span>
+<a id="__codelineno-0-22" name="__codelineno-0-22"></a>
+<a id="__codelineno-0-23" name="__codelineno-0-23"></a><span class="gu">### Revisiones y correcciones de archivos</span>
+<a id="__codelineno-0-24" name="__codelineno-0-24"></a><span class="sb">```</span>
+<a id="__codelineno-0-25" name="__codelineno-0-25"></a><span class="sb">npm run lint</span>
+<a id="__codelineno-0-26" name="__codelineno-0-26"></a><span class="sb">```</span>
+<a id="__codelineno-0-27" name="__codelineno-0-27"></a>
+<a id="__codelineno-0-28" name="__codelineno-0-28"></a><span class="gu">### Personalizar la configuración</span>
+<a id="__codelineno-0-29" name="__codelineno-0-29"></a>See [<span class="nt">Configuration Reference</span>](<span class="na">https://cli.vuejs.org/config/</span>).
+</code></pre></div></td></tr></table></div>
 <p>Este archivo resume los comandos que se deben utilizar para gestionar el proyecto.</p>
-<p>Sabemos que en <strong>[VSCode]</strong> hay tareas de <strong>[npm]</strong> disponibles para su ejecución:</p>
-<p><img src="images/10000000000006FF000001C5AB06CAC3.png" width="636" height="161" style="width:16.82cm;height:4.255cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000006FF000001C5AB06CAC3.png" /></p>
+<p>Sabemos que en <strong>[VSCode]</strong> se proponen para su ejecución las tareas <strong>[npm]</strong>:</p>
+<p><img src="images/10000000000006FF000001C5AB06CAC3.png" width="636" height="161" style="width:16.82cm;height:4.249cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000006FF000001C5AB06CAC3.png" /></p>
 <ul>
-  <li>En <b>[1-3]</b>, ejecutamos el comando<b> [serve]</b>, que compilará y, a continuación, ejecutará el proyecto <b>[4-5]</b>;
+  <li>en <b>[1-3]</b>, ejecutamos el comando <b>[serve]</b>, que compilará y, a continuación, ejecutará el proyecto <b>[4-5]</b>;
   </li>
 </ul>
 
-<p>En la URL <strong>[http://localhost:8080]</strong>, obtenemos la siguiente página:</p>
-<p><img src="images/10000000000005C60000049A83E55A37.png" width="370" height="295" style="width:9.783cm;height:7.796cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000005C60000049A83E55A37.png" /></p>
+<p>En URL <strong>[http://localhost:8080]</strong>, obtenemos la siguiente página:</p>
+<p><img src="images/10000000000005C60000049A83E55A37.png" width="370" height="294" style="width:9.783cm;height:7.789cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000005C60000049A83E55A37.png" /></p>
 <p>Más adelante explicaremos qué ha llevado a esta página.</p>
-<p>Continuemos con la configuración de nuestro entorno de trabajo:</p>
-<p><img src="images/10000000000007930000036A2200C029.png" width="582" height="262" style="width:15.392cm;height:6.937cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000007930000036A2200C029.png" /></p>
+<p>Continuemos configurando nuestro entorno de trabajo:</p>
+<p><img src="images/10000000000007930000036A2200C029.png" width="582" height="262" style="width:15.392cm;height:6.939cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000007930000036A2200C029.png" /></p>
 <ul>
-  <li>en <b>[2] </b>arriba, vemos indicadores<b> [git]</b>. <b>[git] </b>es un sistema de control de versiones de código fuente que permite gestionar las sucesivas versiones del código y compartirlas entre los desarrolladores. Desactivaremos esta herramienta para el proyecto;
+  <li>En <b>[2]</b>, arriba, vemos los indicadores <b>[git]</b>. <b>[git] </b>es un gestor de código fuente que permite gestionar versiones sucesivas del mismo y compartirlas entre desarrolladores. Vamos a desactivar esta herramienta para el proyecto;
   </li>
-  <li>En <b>[3-5]</b>, accedemos a las propiedades del proyecto;
+  <li>en <b>[3-5]</b>, vamos a las propiedades del proyecto;
   </li>
 </ul>
 
-<p><img src="images/100000000000042B000002D0FFC38A47.png" width="320" height="216" style="width:8.47cm;height:5.715cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000042B000002D0FFC38A47.png" /></p>
+<p><img src="images/100000000000042B000002D0FFC38A47.png" width="320" height="216" style="width:8.47cm;height:5.72cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000042B000002D0FFC38A47.png" /></p>
 <ul>
   <li>en <b>[9-10]</b>, desactivamos el uso de <b>[git] </b>en el proyecto;
   </li>
 </ul>
 
-<p>Escribiremos varias pruebas para demostrar cómo funciona <strong>[vue.js]</strong>. Sin embargo, no queremos crear un nuevo proyecto cada vez, ya que esto requeriría generar una carpeta <strong>[node_modules]</strong> cada vez, y esta carpeta tiene un tamaño de varios cientos de megabytes. Repasemos las tareas <strong>[npm]</strong> en el archivo <strong>[package.json]</strong>:</p>
+<p>Vamos a escribir varias pruebas para mostrar el funcionamiento de <strong>[vue.js]</strong>. Sin embargo, no queremos crear un nuevo proyecto cada vez, ya que entonces habría que generar cada vez una carpeta <strong>[node_modules]</strong>, que ocupa varios cientos de megabytes. Volvamos a las tareas <strong>[npm]</strong> del archivo <strong>[package.json]</strong>:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#2e75b6">&quot;scripts&quot;</span><span style="color:#000000">: {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#2e75b6">&quot;serve&quot;</span><span style="color:#000000">: </span><span style="color:#a31515">&quot;vue-cli-service serve vuejs-00/main.js&quot;</span><span style="color:#000000">,</span></span></span>
@@ -1043,7 +1071,7 @@
 </code></pre></div>
 
 <ul>
-  <li>línea 2: el comando<b> [serve] </b>utiliza por defecto:
+  <li>línea 2: el comando <b>[serve] </b>utiliza por defecto:
     <ul>
       <li>el archivo <b>[public/index.html]</b>;
       </li>
@@ -1053,36 +1081,36 @@
   </li>
 </ul>
 
-<p>En la línea 2, puedes especificar el punto de entrada del proyecto para el comando <strong>[serve]</strong>, por ejemplo:</p>
+<p>En la línea 2, es posible especificar en el comando <strong>[serve]</strong> el punto de entrada del proyecto, por ejemplo:</p>
 <div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#2e75b6">&quot;serve&quot;</span><span style="color:#000000">: </span><span style="color:#a31515">&quot;vue-cli-service serve vuejs-00/main.js&quot;</span><span style="color:#000000">,</span></span></span>
 </code></pre></div>
 
-<p>Probémoslo:</p>
-<p><img src="images/10000000000007DE00000279D843579C.png" width="636" height="200" style="width:16.82cm;height:5.286cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000007DE00000279D843579C.png" /></p>
+<p>Probemos:</p>
+<p><img src="images/10000000000007DE00000279D843579C.png" width="636" height="200" style="width:16.82cm;height:5.279cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000007DE00000279D843579C.png" /></p>
 <ul>
-  <li>en <b>[1]</b>, la carpeta<b> [src] </b>se ha renombrado como <b>[vuejs-00]</b>;
+  <li>en <b>[1]</b>, la carpeta <b>[src] </b>se ha renombrado como <b>[vuejs-00]</b>;
   </li>
-  <li>En <b>[2-3]</b>, se ha modificado el comando<b> [serve]</b>;
+  <li>en <b>[2-3]</b>, se ha modificado el comando <b>[serve]</b>;
   </li>
-  <li>En <b>[4-6]</b>, ejecutamos el proyecto;
+  <li>en <b>[4-6]</b>, se ejecuta el proyecto;
   </li>
 </ul>
 
-<p>Obtenemos el mismo resultado que antes:</p>
-<p><img src="images/10000000000004FB00000392CB7FEF0D.png" width="319" height="228" style="width:8.43cm;height:6.043cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000004FB00000392CB7FEF0D.png" /></p>
+<p>Se obtiene el mismo resultado que anteriormente:</p>
+<p><img src="images/10000000000004FB00000392CB7FEF0D.png" width="319" height="228" style="width:8.43cm;height:6.04cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000004FB00000392CB7FEF0D.png" /></p>
 <p>Para nuestras pruebas, procederemos de la siguiente manera:</p>
 <ul>
-  <li>escribiendo código en una carpeta<b> [vuejs-xx] </b>dentro del proyecto;
+  <li>escribir el código en una carpeta <b>[vuejs-xx] </b>del proyecto;
   </li>
-  <li>probar este proyecto utilizando el comando <b>[vue-cli-service serve vuejs-xx/main.js] </b>en el archivo<b> [package.json]</b>;
+  <li>Prueba de este proyecto con el comando <b>[vue-cli-service serve vuejs-xx/main.js] </b>en el archivo <b>[package.json]</b>;
   </li>
 </ul>
 
-<p>Cuando el servidor de desarrollo está en funcionamiento, cualquier cambio en uno de los archivos del proyecto provoca una recompilación. Por este motivo, desactivamos el modo <strong>[Guardado automático]</strong> en <strong>[VSCode]</strong>. De hecho, no queremos que se produzca una recompilación cada vez que escribimos caracteres en uno de los archivos del proyecto. Solo queremos que se recompile en determinados momentos:</p>
-<p><img src="images/100000000000022B000002F6F4291A79.png" width="166" height="227" style="width:4.399cm;height:6.008cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000022B000002F6F4291A79.png" /></p>
+<p>Cuando se inicia el servidor de desarrollo, cualquier modificación de uno de los archivos del proyecto provoca una recompilación. Por este motivo, desactivamos el modo <strong>[Auto Save]</strong> de <strong>[VSCode]</strong>. De hecho, no queremos que se produzca una recompilación cada vez que se escriben caracteres en uno de los archivos del proyecto. Solo queremos que se recompile en determinados momentos:</p>
+<p><img src="images/100000000000022B000002F6F4291A79.png" width="166" height="228" style="width:4.399cm;height:6.02cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000022B000002F6F4291A79.png" /></p>
 <ul>
-  <li>en <b>[2]</b>, la opción<b> [Guardado automático] </b>no debe estar marcada;
+  <li>en <b>[2]</b>, la opción <b>[Auto Save] </b>no debe estar marcada;
   </li>
 </ul>
 

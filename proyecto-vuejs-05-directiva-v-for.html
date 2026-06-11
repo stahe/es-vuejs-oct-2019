@@ -15,10 +15,10 @@
         <link rel="canonical" href="https://stahe.github.io/es-vuejs-oct-2019/proyecto-vuejs-05-directiva-v-for.html">
       
       
-        <link rel="prev" href="proyecto-vuejs-04-directivas-v-model-v-bind-propiedades-calculadas-formulario-de-entrada.html">
+        <link rel="prev" href="proyecto-vuejs-04-directivas-v-model-v-bind-atributos-calculados-formulario-de-entrada.html">
       
       
-        <link rel="next" href="proyecto-vuejs-06-diseno-de-una-vista-con-slots.html">
+        <link rel="next" href="proyecto-vuejs-06-diseno-de-una-vista-con-ranuras.html">
       
       
         
@@ -29,7 +29,7 @@
     
     
       
-        <title>7. Proyecto [vuejs-05]: directiva [v-for] - Una introducción al marco Vue.js a través de ejemplos</title>
+        <title>7. proyecto [vuejs-05]: directiva [v-for] - Una introducción al marco Vue.js a través de ejemplos</title>
       
     
     
@@ -56,6 +56,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -128,7 +130,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              7. Proyecto [vuejs-05]: directiva [v-for]
+              7. proyecto [vuejs-05]: directiva [v-for]
             
           </span>
         </div>
@@ -330,14 +332,14 @@
   
   
     <li class="md-nav__item">
-      <a href="configuracion-de-un-entorno-de-desarrollo.html" class="md-nav__link">
+      <a href="creacion-de-un-entorno-de-trabajo.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    2. Configuración de un entorno de desarrollo
+    2. Creación de un entorno de trabajo
   
 
     
@@ -357,14 +359,14 @@
   
   
     <li class="md-nav__item">
-      <a href="proyecto-vuejs-01-conceptos-basicos.html" class="md-nav__link">
+      <a href="proyecto-vuejs-01-los-fundamentos.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    3. Proyecto [vuejs-01]: Conceptos básicos
+    3. proyecto [vuejs-01]: los fundamentos
   
 
     
@@ -384,14 +386,14 @@
   
   
     <li class="md-nav__item">
-      <a href="proyecto-vuejs-02-uso-del-marco-css-bootstrap.html" class="md-nav__link">
+      <a href="proyecto-vuejs-02-uso-del-framework-bootstrap.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4. Proyecto [vuejs-02]: Uso del marco CSS Bootstrap
+    4. Proyecto [vuejs-02]: uso del framework Bootstrap
   
 
     
@@ -418,7 +420,7 @@
   <span class="md-ellipsis">
     
   
-    5. Proyecto [vuejs-03]: Gestión de eventos
+    5. Proyecto [vuejs-03]: gestión de eventos
   
 
     
@@ -438,14 +440,14 @@
   
   
     <li class="md-nav__item">
-      <a href="proyecto-vuejs-04-directivas-v-model-v-bind-propiedades-calculadas-formulario-de-entrada.html" class="md-nav__link">
+      <a href="proyecto-vuejs-04-directivas-v-model-v-bind-atributos-calculados-formulario-de-entrada.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    6. proyecto [vuejs-04]: directivas [v-model, v-bind], propiedades calculadas, formulario de entrada
+    6. proyecto [vuejs-04]: directivas [v-model, v-bind], atributos calculados, formulario de entrada
   
 
     
@@ -481,7 +483,7 @@
   <span class="md-ellipsis">
     
   
-    7. Proyecto [vuejs-05]: directiva [v-for]
+    7. proyecto [vuejs-05]: directiva [v-for]
   
 
     
@@ -499,7 +501,7 @@
   <span class="md-ellipsis">
     
   
-    7. Proyecto [vuejs-05]: directiva [v-for]
+    7. proyecto [vuejs-05]: directiva [v-for]
   
 
     
@@ -583,14 +585,14 @@
   
   
     <li class="md-nav__item">
-      <a href="proyecto-vuejs-06-diseno-de-una-vista-con-slots.html" class="md-nav__link">
+      <a href="proyecto-vuejs-06-diseno-de-una-vista-con-ranuras.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    8. proyecto [vuejs-06]: diseño de una vista con slots
+    8. proyecto [vuejs-06]: diseño de una vista con ranuras
   
 
     
@@ -617,7 +619,7 @@
   <span class="md-ellipsis">
     
   
-    9. proyecto [vuejs-07]: propagación de eventos en la jerarquía de componentes
+    9. Proyecto [vuejs-07]: propagación de eventos en la jerarquía de componentes
   
 
     
@@ -644,7 +646,7 @@
   <span class="md-ellipsis">
     
   
-    10. Proyecto [vuejs-08]: Eventos independientes de la jerarquía de componentes, ciclo de vida de los componentes
+    10. Proyecto [vuejs-08]: eventos independientes de la jerarquía de componentes, ciclo de vida de los componentes
   
 
     
@@ -664,14 +666,14 @@
   
   
     <li class="md-nav__item">
-      <a href="proyecto-vuejs-09-uso-de-un-complemento-eventbus.html" class="md-nav__link">
+      <a href="proyecto-vuejs-09-uso-de-un-plugin-eventbus.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    11. Proyecto [vuejs-09]: Uso de un complemento [eventBus]
+    11. Proyecto [vuejs-09]: uso de un plugin [eventBus]
   
 
     
@@ -691,14 +693,14 @@
   
   
     <li class="md-nav__item">
-      <a href="proyecto-vuejs-10-plugin-dao-solicitudes-http-asincronas.html" class="md-nav__link">
+      <a href="proyecto-vuejs-10-plugin-dao-solicitudes-asincronas-http.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    12. Proyecto [vuejs-10]: plugin [dao], solicitudes HTTP asíncronas
+    12. Proyecto [vuejs-10]: plugin [dao], solicitudes asíncronas HTTP
   
 
     
@@ -772,14 +774,14 @@
   
   
     <li class="md-nav__item">
-      <a href="proyecto-vuejs-13-actualizacion-de-un-componente-mediante-una-sesion.html" class="md-nav__link">
+      <a href="proyecto-vuejs-13-actualizacion-de-un-componente-uso-de-una-sesion.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    15. Proyecto [vuejs-13]: Actualización de un componente mediante una sesión
+    15. proyecto [vuejs-13]: actualización de un componente, uso de una sesión
   
 
     
@@ -806,7 +808,7 @@
   <span class="md-ellipsis">
     
   
-    16. Proyecto [vuejs-14]: Hacer que la sesión sea reactiva
+    16. Proyecto [vuejs-14]: hacer que la sesión sea reactiva
   
 
     
@@ -833,7 +835,7 @@
   <span class="md-ellipsis">
     
   
-    17. Proyecto [vuejs-15]: Uso del complemento [Vuex]
+    17. Proyecto [vuejs-15]: uso del complemento [Vuex]
   
 
     
@@ -880,14 +882,14 @@
   
   
     <li class="md-nav__item">
-      <a href="mejoras-en-el-cliente-de-vuejs.html" class="md-nav__link">
+      <a href="mejoras-del-cliente-vuejs.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    19. Mejoras en el cliente de Vue.js
+    19. Mejoras del cliente Vue.js
   
 
     
@@ -944,14 +946,14 @@
 
 
 
-<p><a id="refheadingtoc2479832728496130"></a></p>
-<h1 id="7-proyecto-vuejs-05-directiva-v-for">7. <span style="color: #365f91"><strong>Proyecto</strong> [vuejs-05]<strong>: directiva</strong> [v-for]</span></h1>
-<p>El proyecto <strong>[vuejs-05]</strong> introduce la directiva <strong>[v-for]</strong>:</p>
+<p><span id="refheadingtoc2479832728496130" name="refheadingtoc2479832728496130" class="odt-bookmark-anchor"></span></p>
+<h1 id="7-proyecto-vuejs-05-directiva-v-for">7. <span style="color: #365f91"><strong>proyecto</strong> [vuejs-05]<strong>: directiva</strong> [v-for]</span></h1>
+<p>El proyecto <strong>[vuejs-05]</strong> presenta la directiva <strong>[v-for]</strong>:</p>
 <p><img src="images/100000000000010C00000143B6F6D834.png" width="94" height="113" style="width:2.482cm;height:2.992cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000010C00000143B6F6D834.png" /></p>
-<p><a id="refheadingtoc2479852728496130"></a></p>
+<p><span id="refheadingtoc2479852728496130" name="refheadingtoc2479852728496130" class="odt-bookmark-anchor"></span></p>
 <h2 id="71-el-script-principal-mainjs">7.1. <span style="color: #4f81bd"><strong>El script principal</strong> [main.js]</span></h2>
 <p>El código del script principal <strong>[main.js]</strong> es idéntico al del script <strong>[main.js]</strong> de los proyectos anteriores.</p>
-<p><a id="refheadingtoc2479872728496130"></a></p>
+<p><span id="refheadingtoc2479872728496130" name="refheadingtoc2479872728496130" class="odt-bookmark-anchor"></span></p>
 <h2 id="72-el-componente-principal-app">7.2. <span style="color: #4f81bd"><strong>El componente principal</strong> [App]</span></h2>
 <p>El código del componente <strong>[App]</strong> es el siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
@@ -965,11 +967,11 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">&lt;/</span><span style="color:#800000">b-card</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">&lt;/</span><span style="color:#800000">b-container</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;/</span><span style="color:#800000">template</span><span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span><span style="color:#800000">script</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">import</span><span style="color:#000000"> VFor </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#a31515">&quot;./components/VFor.vue&quot;</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">export</span><span style="color:#000000"> </span><span style="color:#0000ff">default</span><span style="color:#000000"> {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    name: </span><span style="color:#a31515">&quot;app&quot;</span><span style="color:#000000">,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    components: {</span></span>
@@ -980,30 +982,31 @@
 </code></pre></div>
 
 <ul>
-  <li>líneas 7, 14, 19: el componente<b> [App] </b>utiliza el componente<b> [VFor]</b>;
+  <li>líneas 7, 14, 19: el componente <b>[App] </b>utiliza el componente <b>[VFor]</b>;
   </li>
 </ul>
-<p><a id="refheadingtoc2479892728496130"></a></p>
+
+<p><span id="refheadingtoc2479892728496130" name="refheadingtoc2479892728496130" class="odt-bookmark-anchor"></span></p>
 <h2 id="73-el-componente-vfor">7.3. <span style="color: #4f81bd"><strong>El componente</strong> [VFor]</span></h2>
 <p>El resultado visual será el siguiente:</p>
-<p><img src="images/100000000000059C00000285C7E668AF.png" width="359" height="161" style="width:9.5cm;height:4.267cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000059C00000285C7E668AF.png" /></p>
+<p><img src="images/100000000000059C00000285C7E668AF.png" width="359" height="161" style="width:9.5cm;height:4.27cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000059C00000285C7E668AF.png" /></p>
 <p><img src="images/1000000000000569000003298849A835.png" width="346" height="202" style="width:9.162cm;height:5.352cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000569000003298849A835.png" /></p>
 <p>El código del componente <strong>[VFor]</strong> es el siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span><span style="color:#800000">template</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">&lt;</span><span style="color:#800000">div</span><span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- a drop-down list --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- una lista desplegable --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">&lt;</span><span style="color:#800000">b-dropdown</span><span style="color:#000000"> </span><span style="color:#ff0000">id</span><span style="color:#0000ff">=&quot;dropdown&quot;</span><span style="color:#000000"> </span><span style="color:#ff0000">text</span><span style="color:#0000ff">=&quot;Options&quot;&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#0000ff">&lt;</span><span style="color:#800000">b-dropdown-item</span><span style="color:#000000"> </span><span style="color:#ff0000">v-for</span><span style="color:#0000ff">=&quot;(option,index) in options&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                       </span><span style="color:#ff0000">:key</span><span style="color:#0000ff">=&quot;option.id&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                       </span><span style="color:#ff0000">@click</span><span style="color:#0000ff">=&quot;select(index)&quot;&gt;</span><span style="font-weight:bold;color:#000000">{{</span><span style="color:#800080">option.text</span><span style="font-weight:bold;color:#000000">}}</span><span style="color:#0000ff">&lt;/</span><span style="color:#800000">b-dropdown-item</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">&lt;/</span><span style="color:#800000">b-dropdown</span><span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- button --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- botón --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">&lt;</span><span style="color:#800000">b-button</span><span style="color:#000000"> </span><span style="color:#ff0000">class</span><span style="color:#0000ff">=&quot;ml-3&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">              </span><span style="color:#ff0000">variant</span><span style="color:#0000ff">=&quot;primary&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">              </span><span style="color:#ff0000">@click</span><span style="color:#0000ff">=&quot;generateErrors&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">              </span><span style="color:#ff0000">v-if</span><span style="color:#0000ff">=&quot;!error&quot;&gt;</span><span style="color:#000000">Générer une liste d&#x27;erreurs</span><span style="color:#0000ff">&lt;/</span><span style="color:#800000">b-button</span><span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- alert --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- alerta --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">&lt;</span><span style="color:#800000">b-alert</span><span style="color:#000000"> </span><span style="color:#ff0000">show</span><span style="color:#000000"> </span><span style="color:#ff0000">variant</span><span style="color:#0000ff">=&quot;danger&quot;</span><span style="color:#000000"> </span><span style="color:#ff0000">v-if</span><span style="color:#0000ff">=&quot;error&quot;</span><span style="color:#000000"> </span><span style="color:#ff0000">class</span><span style="color:#0000ff">=&quot;mt-3&quot;&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      Les erreurs suivantes se sont produites :</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#0000ff">&lt;</span><span style="color:#800000">br</span><span style="color:#000000"> </span><span style="color:#0000ff">/&gt;</span></span></span>
@@ -1017,15 +1020,15 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span><span style="color:#800000">script</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">export</span><span style="color:#000000"> </span><span style="color:#0000ff">default</span><span style="color:#000000"> {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    name: </span><span style="color:#a31515">&quot;VFor&quot;</span><span style="color:#000000">,</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// propriétés statiques du composant</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// propiedades estáticas del componente</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    data() {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#0000ff">return</span><span style="color:#000000"> {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">// liste des erreurs</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">// lista de errores</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        erreurs: [],</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">// erreur ou pas</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">// error o no</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        error: </span><span style="color:#0000ff">false</span><span style="color:#000000">,</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">// liste des options du menu</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">// lista de opciones del menú</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        options: [</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">          { text: </span><span style="color:#a31515">&quot;option 1&quot;</span><span style="color:#000000">, id: 1 },</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">          { text: </span><span style="color:#a31515">&quot;option 2&quot;</span><span style="color:#000000">, id: 2 },</span></span></span>
@@ -1033,15 +1036,15 @@
 <span class="odt-code-line"><span class="odt-code-line-content">        ]</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      };</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    },</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// méthodes</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// métodos</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    methods: {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// génération d&#x27;une liste d&#x27;erreurs</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// generación de una lista de errores</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      generateErrors() {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">this</span><span style="color:#000000">.erreurs = </span><span style="font-weight:bold;color:#000000">[&quot;erreur 1&quot;, &quot;erreur 2&quot;, &quot;erreur 3&quot;]</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">this</span><span style="color:#000000">.error = </span><span style="color:#0000ff">true</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      },</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// l&#x27;utilisateur a sélectionné une option</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// el usuario ha seleccionado una opción</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      select(index) {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        alert(</span><span style="color:#a31515">&quot;Vous avez choisi : &quot;</span><span style="color:#000000"> + </span><span style="color:#0000ff">this</span><span style="color:#000000">.options</span><span style="font-weight:bold;color:#000000">[index]</span><span style="color:#000000">.text);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      }</span></span>
@@ -1052,38 +1055,39 @@
 
 <p><strong>Comentarios</strong></p>
 <ul>
-  <li>línea 4: la etiqueta &lt;b-dropdown&gt; se utiliza para definir una lista desplegable <b>[1] </b>en forma de botón en el que se hace clic para ver las opciones de la lista <b>[2]</b>. <b>[text=&#x27;Opciones&#x27;] </b>define el texto que se muestra en el botón <b>[1]</b>;
+  <li>línea 4: la etiqueta &lt;b-dropdown&gt; sirve para definir una lista desplegable <b>[1] </b>en forma de botón en el que se hace clic para ver las opciones de la lista <b>[2]</b>. <b>[text=’Options’] </b>define el texto que se muestra en el botón <b>[1]</b>;
   </li>
-  <li>líneas 5–7: la etiqueta &lt;dropdown-item&gt; define un elemento de la lista desplegable;
+  <li>líneas 5-7: la etiqueta &lt;dropdown-item&gt; define un elemento de la lista desplegable;
   </li>
-  <li>línea 5: el atributo<b> [v-for] </b>indica que la etiqueta &lt;dropdown-item&gt; debe repetirse para cada elemento <b>[option] </b>del atributo<b> [options]</b>, líneas 37–41, del componente. <b>[index] </b>representa el número del elemento en la lista <b>[0, 1, ..., n]</b>. El nombre del elemento<b> [option] </b>y el índice son arbitrarios. Podríamos haber escrito <b>[&lt;b-dropdown-item v-for=&quot;(o,i) in options&quot; :key=&quot;o.id&quot; @click=&quot;select(i)&quot;&gt;{{o.text}}&lt;/b-dropdown-item&gt;]</b>;
+  <li>línea 5: el atributo <b>[v-for] </b>indica que la etiqueta &lt;dropdown-item&gt; debe repetirse para cada elemento <b>[option] </b>del atributo <b>[options]</b>, líneas 37-41, del componente. <b>[index] </b>representa el número del elemento en la lista <b>[0, 1, ..., n]</b>. El nombre del elemento <b>[option], </b>así como el del índice, son libres. Se podría haber escrito <b>[&lt;b-dropdown-item v-for=&quot;(o,i) in options&quot; :key=&quot;o.id&quot; @click=&quot;select(i)&quot;&gt;{{o.text}}&lt;/b-dropdown-item&gt;]</b>;
   </li>
-  <li>línea 6: si se omite el atributo<b> [key]</b>, ESLint emite una advertencia. El valor del atributo<b> [key] </b>debe mantenerse constante a lo largo del tiempo. Por lo tanto, el valor<b> [index] </b>del elemento no es adecuado. Esto se debe a que, si se elimina este elemento, los valores<b> [index] </b>de los elementos que le siguen en la lista se reducirán en 1. Así que aquí utilizamos el valor <b>[option.id] </b>como valor de clave, líneas 38-40, que no cambiará si se elimina un elemento. El atributo<b> [key] </b>es utilizado por <b>[Vue.js] </b>para optimizar la re-renderización del DOM (Modelo de Objetos del Documento) cuando es necesario volver a renderizar la lista. Fíjate en la notación<b> [:key]</b>, ya que <b>[key] </b>tiene un valor dinámico;
+  <li>línea 6: si se omite el atributo <b>[key]</b>, ESLint emite una advertencia. El valor del atributo <b>[key] </b>debe mantenerse a lo largo del tiempo.  Por lo tanto, el valor <b>[index] </b>del elemento no es adecuado. Porque si se elimina este elemento, los valores <b>[index] </b>de los que están detrás de él en la lista se reducirán en 1. Por lo tanto, aquí se toma como valor de clave el valor <b>[option.id]</b>, líneas 38-40, que no cambiará en caso de eliminación de un elemento. El atributo <b>[key] </b>es un elemento de optimización de la regeneración del DOM (Document Object Model) por parte de <b>[Vue.js] </b>cuando la lista debe regenerarse. Tenga en cuenta la notación <b>[:key]</b>, ya que <b>[key] </b>tiene un valor dinámico;
   </li>
-  <li>línea 7: el método<b> [select(index)]</b>, líneas 49-51, se llamará cuando el usuario haga clic en un elemento de la lista;
+  <li>línea 7: el método <b>[select(index)]</b>, líneas 49-51, se llamará cuando el usuario haga clic en un elemento de la lista;
   </li>
   <li>línea 7: el texto de la opción será el valor <b>[option.text] </b>definido en las líneas 37-41;
   </li>
-  <li>línea 10: el botón<b> [3]</b>. <b>[class=’ml-3] </b>significa margen (m) izquierdo (l) de tres espaciadores. <b>[@click=&quot;generateErrors&quot;] </b>indica que el método<b> [generateErrors]</b>, líneas 45–48, se ejecutará al hacer <b>[click] </b>en el botón. <b>[v-if=&quot;!error&quot;] </b>indica que la visualización del botón depende del valor del atributo estático <b>[error] </b>de la línea 35;
+  <li>línea 10: el botón <b>[3]</b>. <b>[class=’ml-3] </b>significa margen (m) izquierdo (l) de tres espaciadores. <b>[@click=&quot;generateErrors&quot;] </b>indica que el método <b>[generateErrors]</b>, líneas 45-48, se ejecutará al pulsar <b>[click] </b>en el botón. <b>[v-if=&quot;!error&quot;] </b>indica que la visualización del botón depende del valor del atributo estático <b>[error] </b>de la línea 35;
   </li>
-  <li>líneas 15-21: una alerta<b> [danger] [4]</b>, también controlada por el atributo estático <b>[error] </b>de la línea 35. El atributo<b> [class=’mt-3’] </b>(margen superior <b>de 3 </b>espaciadores) establece el espacio entre esta alerta y el elemento situado encima de ella;
+  <li>líneas 15-21: una alerta de tipo <b>[danger] [4] </b>controlada también por el atributo estático <b>[error] </b>de la línea 35. El atributo <b>[class=’mt-3’] </b>(margin top<b> 3 </b>spacers) establece el espacio entre esta alerta y el elemento que se encuentra encima de ella;
   </li>
   <li>línea 27: la etiqueta HTML &lt;br /&gt; crea un salto de línea;
   </li>
-  <li>línea 18: inicio de una lista desordenada <b>[ul=lista desordenada]</b>;
+  <li>línea 18: inicio de una lista no ordenada <b>[ul=unordered list]</b>;
   </li>
-  <li>línea 19: la etiqueta &lt;li&gt; define un elemento de lista &lt;ul&gt;. Aquí, de nuevo, utilizamos una directiva<b> [v-for] </b>para generar la etiqueta varias veces, tantas como elementos haya en la matriz<b> [errors] </b>de la línea 33. Aquí utilizamos el atributo<b> [:key=index]</b>. Mencionamos anteriormente que el índice de los elementos de la lista no es una buena forma de distinguirlos, ya que si se elimina un elemento, cambian los índices de todos los elementos posteriores. En este caso, esto no importa porque es poco probable que se eliminen los elementos de la lista de errores;
+  <li>línea 19: la etiqueta &lt;li&gt; define un elemento de la lista &lt;ul&gt;. Aquí también se utiliza una directiva <b>[v-for] </b>para generar la etiqueta varias veces. Tantas veces aquí como elementos tenga la tabla <b>[erreurs] </b>de la línea 33. Aquí se utiliza el atributo <b>[:key=index]</b>. Anteriormente se ha dicho que el índice de los elementos de una lista no es un buen discriminante entre los elementos de la lista, ya que, en caso de eliminar un elemento, todos los elementos siguientes ven cómo cambia su índice. Aquí esto no tiene importancia, ya que los elementos de la lista de errores no son susceptibles de ser eliminados;
   </li>
-  <li>línea 19: esta línea se utiliza para mostrar el elemento<b> [error] </b>de la lista<b> [errors]</b>;
+  <li>línea 19: el elemento sirve para mostrar el elemento <b>[erreur] </b>de la lista <b>[erreurs]</b>;
   </li>
-  <li>líneas 30–43: Todos los elementos dinámicos de la <b>[plantilla] </b>son atributos del componente. Aquí no hay propiedades<b> [props] </b>cuyos valores sean establecidos por el componente padre;
+  <li>líneas 30-43: todos los elementos dinámicos de <b>[template] </b>son atributos del componente. Aquí no hay ninguna propiedad de tipo <b>[props] </b>cuyo valor sea fijado por el componente padre;
   </li>
-  <li>líneas 48–55: El método<b> [generateErrors] </b>genera la lista de errores que mostrará la etiqueta &lt;ul&gt; de las líneas 16–18. Además, modifica el atributo estático <b>[error]</b>, tanto para mostrar esta lista de errores (línea 15) como para ocultar el botón de generación (línea 13);
+  <li>líneas 48-55: el método <b>[generateErrors] </b>genera la lista de errores que se mostrará mediante la etiqueta &lt;ul&gt; de las líneas 16-18. Además, modifica el atributo estático <b>[error]</b>, tanto para mostrar esta lista de errores (línea 15) como para ocultar el botón de generación (línea 13);
   </li>
 </ul>
-<p><a id="refheadingtoc2479912728496130"></a></p>
+
+<p><span id="refheadingtoc2479912728496130" name="refheadingtoc2479912728496130" class="odt-bookmark-anchor"></span></p>
 <h2 id="74-ejecucion-del-proyecto">7.4. <span style="color: #4f81bd">Ejecución del proyecto</span></h2>
-<p><img src="images/100000000000071C0000023D32BB36D5.png" width="546" height="172" style="width:14.452cm;height:4.551cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000071C0000023D32BB36D5.png" /></p>
+<p><img src="images/100000000000071C0000023D32BB36D5.png" width="546" height="172" style="width:14.452cm;height:4.553cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000071C0000023D32BB36D5.png" /></p>
 
 
 

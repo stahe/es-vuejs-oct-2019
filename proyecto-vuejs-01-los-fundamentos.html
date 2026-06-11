@@ -12,13 +12,13 @@
         <meta name="author" content="Serge Tahé">
       
       
-        <link rel="canonical" href="https://stahe.github.io/es-vuejs-oct-2019/proyecto-vuejs-01-conceptos-basicos.html">
+        <link rel="canonical" href="https://stahe.github.io/es-vuejs-oct-2019/proyecto-vuejs-01-los-fundamentos.html">
       
       
-        <link rel="prev" href="configuracion-de-un-entorno-de-desarrollo.html">
+        <link rel="prev" href="creacion-de-un-entorno-de-trabajo.html">
       
       
-        <link rel="next" href="proyecto-vuejs-02-uso-del-marco-css-bootstrap.html">
+        <link rel="next" href="proyecto-vuejs-02-uso-del-framework-bootstrap.html">
       
       
         
@@ -29,7 +29,7 @@
     
     
       
-        <title>3. Proyecto [vuejs-01]: Conceptos básicos - Una introducción al marco Vue.js a través de ejemplos</title>
+        <title>3. proyecto [vuejs-01]: los fundamentos - Una introducción al marco Vue.js a través de ejemplos</title>
       
     
     
@@ -56,6 +56,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -92,7 +94,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#3-proyecto-vuejs-01-conceptos-basicos" class="md-skip">
+        <a href="#3-proyecto-vuejs-01-los-fundamentos" class="md-skip">
           Skip to content
         </a>
       
@@ -128,7 +130,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              3. Proyecto [vuejs-01]: Conceptos básicos
+              3. proyecto [vuejs-01]: los fundamentos
             
           </span>
         </div>
@@ -330,14 +332,14 @@
   
   
     <li class="md-nav__item">
-      <a href="configuracion-de-un-entorno-de-desarrollo.html" class="md-nav__link">
+      <a href="creacion-de-un-entorno-de-trabajo.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    2. Configuración de un entorno de desarrollo
+    2. Creación de un entorno de trabajo
   
 
     
@@ -366,14 +368,14 @@
         
       
       
-      <a href="proyecto-vuejs-01-conceptos-basicos.html" class="md-nav__link md-nav__link--active">
+      <a href="proyecto-vuejs-01-los-fundamentos.html" class="md-nav__link md-nav__link--active">
         
   
   
   <span class="md-ellipsis">
     
   
-    3. Proyecto [vuejs-01]: Conceptos básicos
+    3. proyecto [vuejs-01]: los fundamentos
   
 
     
@@ -394,14 +396,14 @@
   
   
     <li class="md-nav__item">
-      <a href="proyecto-vuejs-02-uso-del-marco-css-bootstrap.html" class="md-nav__link">
+      <a href="proyecto-vuejs-02-uso-del-framework-bootstrap.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4. Proyecto [vuejs-02]: Uso del marco CSS Bootstrap
+    4. Proyecto [vuejs-02]: uso del framework Bootstrap
   
 
     
@@ -428,7 +430,7 @@
   <span class="md-ellipsis">
     
   
-    5. Proyecto [vuejs-03]: Gestión de eventos
+    5. Proyecto [vuejs-03]: gestión de eventos
   
 
     
@@ -448,14 +450,14 @@
   
   
     <li class="md-nav__item">
-      <a href="proyecto-vuejs-04-directivas-v-model-v-bind-propiedades-calculadas-formulario-de-entrada.html" class="md-nav__link">
+      <a href="proyecto-vuejs-04-directivas-v-model-v-bind-atributos-calculados-formulario-de-entrada.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    6. proyecto [vuejs-04]: directivas [v-model, v-bind], propiedades calculadas, formulario de entrada
+    6. proyecto [vuejs-04]: directivas [v-model, v-bind], atributos calculados, formulario de entrada
   
 
     
@@ -482,7 +484,7 @@
   <span class="md-ellipsis">
     
   
-    7. Proyecto [vuejs-05]: directiva [v-for]
+    7. proyecto [vuejs-05]: directiva [v-for]
   
 
     
@@ -502,14 +504,14 @@
   
   
     <li class="md-nav__item">
-      <a href="proyecto-vuejs-06-diseno-de-una-vista-con-slots.html" class="md-nav__link">
+      <a href="proyecto-vuejs-06-diseno-de-una-vista-con-ranuras.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    8. proyecto [vuejs-06]: diseño de una vista con slots
+    8. proyecto [vuejs-06]: diseño de una vista con ranuras
   
 
     
@@ -536,7 +538,7 @@
   <span class="md-ellipsis">
     
   
-    9. proyecto [vuejs-07]: propagación de eventos en la jerarquía de componentes
+    9. Proyecto [vuejs-07]: propagación de eventos en la jerarquía de componentes
   
 
     
@@ -563,7 +565,7 @@
   <span class="md-ellipsis">
     
   
-    10. Proyecto [vuejs-08]: Eventos independientes de la jerarquía de componentes, ciclo de vida de los componentes
+    10. Proyecto [vuejs-08]: eventos independientes de la jerarquía de componentes, ciclo de vida de los componentes
   
 
     
@@ -583,14 +585,14 @@
   
   
     <li class="md-nav__item">
-      <a href="proyecto-vuejs-09-uso-de-un-complemento-eventbus.html" class="md-nav__link">
+      <a href="proyecto-vuejs-09-uso-de-un-plugin-eventbus.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    11. Proyecto [vuejs-09]: Uso de un complemento [eventBus]
+    11. Proyecto [vuejs-09]: uso de un plugin [eventBus]
   
 
     
@@ -610,14 +612,14 @@
   
   
     <li class="md-nav__item">
-      <a href="proyecto-vuejs-10-plugin-dao-solicitudes-http-asincronas.html" class="md-nav__link">
+      <a href="proyecto-vuejs-10-plugin-dao-solicitudes-asincronas-http.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    12. Proyecto [vuejs-10]: plugin [dao], solicitudes HTTP asíncronas
+    12. Proyecto [vuejs-10]: plugin [dao], solicitudes asíncronas HTTP
   
 
     
@@ -691,14 +693,14 @@
   
   
     <li class="md-nav__item">
-      <a href="proyecto-vuejs-13-actualizacion-de-un-componente-mediante-una-sesion.html" class="md-nav__link">
+      <a href="proyecto-vuejs-13-actualizacion-de-un-componente-uso-de-una-sesion.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    15. Proyecto [vuejs-13]: Actualización de un componente mediante una sesión
+    15. proyecto [vuejs-13]: actualización de un componente, uso de una sesión
   
 
     
@@ -725,7 +727,7 @@
   <span class="md-ellipsis">
     
   
-    16. Proyecto [vuejs-14]: Hacer que la sesión sea reactiva
+    16. Proyecto [vuejs-14]: hacer que la sesión sea reactiva
   
 
     
@@ -752,7 +754,7 @@
   <span class="md-ellipsis">
     
   
-    17. Proyecto [vuejs-15]: Uso del complemento [Vuex]
+    17. Proyecto [vuejs-15]: uso del complemento [Vuex]
   
 
     
@@ -799,14 +801,14 @@
   
   
     <li class="md-nav__item">
-      <a href="mejoras-en-el-cliente-de-vuejs.html" class="md-nav__link">
+      <a href="mejoras-del-cliente-vuejs.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    19. Mejoras en el cliente de Vue.js
+    19. Mejoras del cliente Vue.js
   
 
     
@@ -863,29 +865,29 @@
 
 
 
-<p><a id="refheadingtoc2479492728496130"></a></p>
-<h1 id="3-proyecto-vuejs-01-conceptos-basicos">3. <span style="color: #365f91"><strong>Proyecto</strong> [vuejs-01]<strong>: Conceptos básicos</strong></span></h1>
-<p>Para explicar el código ejecutado en <strong>[vuejs-00],</strong> lo simplificaremos en <strong>[vuejs-01]</strong>. Duplicamos la carpeta <strong>[vuejs-00]</strong> en <strong>[vuejs-01]</strong>:</p>
-<p><img src="images/100000000000044500000366DD4C062F.png" width="328" height="261" style="width:8.67cm;height:6.9cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000044500000366DD4C062F.png" /></p>
+<p><span id="refheadingtoc2479492728496130" name="refheadingtoc2479492728496130" class="odt-bookmark-anchor"></span></p>
+<h1 id="3-proyecto-vuejs-01-los-fundamentos">3. <span style="color: #365f91"><strong>proyecto</strong> [vuejs-01]<strong>: los fundamentos</strong></span></h1>
+<p>Para explicar el código ejecutado en <strong>[vuejs-00]</strong>, lo simplificaremos en <strong>[vuejs-01]</strong>. Duplicamos la carpeta <strong>[vuejs-00]</strong> en <strong>[vuejs-01]</strong>:</p>
+<p><img src="images/100000000000044500000366DD4C062F.png" width="328" height="261" style="width:8.67cm;height:6.909cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000044500000366DD4C062F.png" /></p>
 <p>El proyecto <strong>[vuejs-01]</strong> consta básicamente de cuatro archivos:</p>
 <ul>
   <li><b>[main.js] [2] </b>es el punto de entrada del proyecto;
   </li>
-  <li><b>[App.vue, HelloWorld.vue] [3-4] </b>son componentes<b> de [Vue.js]</b>, que pueden contener opcionalmente los siguientes elementos:
+  <li><b>[App.vue, HelloWorld.vue] y [3-4] </b>son componentes de <b>[Vue.js]</b>, que incluyen opcionalmente los siguientes elementos:
     <ul>
       <li><b>[&lt;template&gt;...&lt;/template&gt;]</b>: código HTML;
       </li>
       <li><b>[&lt;script&gt;...&lt;/script&gt;]</b>: el código JavaScript asociado al código HTML;
       </li>
-      <li><b>[&lt;style&gt;...&lt;/style&gt;]</b>: los estilos CSS asociados al código HTML;
+      <li><b>[&lt;style&gt;...&lt;/style&gt;]</b>: el estilo CSS asociado al código HTML;
       </li>
     </ul>
   </li>
-  <li><b>[public/index.html] [5]</b>: el documento HTML mostrado por el comando<b> [npm run serve]</b>;
+  <li><b>[public/index.html] [5]</b>: el documento HTML visualizado por el comando <b>[npm run serve]</b>;
   </li>
 </ul>
 
-<p>El archivo <strong>[public/index.html]</strong> que se muestra cuando se ejecuta el proyecto es este:</p>
+<p>El archivo <strong>[public/index.html]</strong> que se muestra al ejecutar el proyecto es este:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span><span style="color:#800000">!DOCTYPE</span><span style="color:#000000"> </span><span style="color:#ff0000">html</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span><span style="color:#800000">html</span><span style="color:#000000"> </span><span style="color:#ff0000">lang</span><span style="color:#0000ff">=&quot;en&quot;&gt;</span></span></span>
@@ -901,46 +903,46 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#0000ff">&lt;</span><span style="color:#800000">strong</span><span style="color:#0000ff">&gt;</span><span style="color:#000000">We&#x27;re sorry but vuejs doesn&#x27;t work properly without JavaScript enabled. Please enable it to continue.</span><span style="color:#0000ff">&lt;/</span><span style="color:#800000">strong</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">&lt;/</span><span style="color:#800000">noscript</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">&lt;</span><span style="color:#800000">div</span><span style="color:#000000"> </span><span style="color:#ff0000">id</span><span style="color:#0000ff">=&quot;app&quot;&gt;&lt;/</span><span style="color:#800000">div</span><span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- built files will be auto injected --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- los archivos generados se insertarán automáticamente --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">&lt;/</span><span style="color:#800000">body</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;/</span><span style="color:#800000">html</span><span style="color:#0000ff">&gt;</span></span></span>
 </code></pre></div>
 
-<p>Por lo tanto, este archivo HTML no muestra nada <strong>de forma estática</strong>. Aquí no hay código HTML. La visualización es <strong>dinámica</strong>: el código JavaScript del proyecto generará HTML que sustituirá por completo la etiqueta <strong>[&lt;div id=’app’&gt;]</strong> de la línea 14. El código HTML generado por el JavaScript del proyecto e insertado en lugar de la etiqueta <strong>[&lt;div&gt;]</strong> de la línea 14 proviene de las etiquetas <strong>[template]</strong> de los componentes <strong>[vue.js]</strong>, los archivos con la extensión <strong>[.vue]</strong>.</p>
+<p>Por lo tanto, este archivo HTML no muestra nada <strong>de forma estática</strong>. Aquí no hay ningún código HTML. La visualización es <strong>dinámica</strong>: el código jS del proyecto generará HTML, que sustituirá por completo a la etiqueta <strong>[&lt;div id=’app’&gt;]</strong> de la línea 14. El código HTML generado por el código jS del proyecto e insertado en lugar de la etiqueta <strong>[&lt;div&gt;]</strong> de la línea 14 procede de las etiquetas <strong>[template]</strong> de los componentes <strong>[vue.js]</strong>, los archivos con el sufijo <strong>[.vue]</strong>.</p>
 <p>El código HTML se inserta dinámicamente en la línea 14 mediante el siguiente script <strong>[vuejs-01/main.js]</strong>:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content">// imports</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// importaciones</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> Vue </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#a31515">&#x27;vue&#x27;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> App </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#a31515">&#x27;./App.vue&#x27;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// configuration</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// configuración</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">Vue.config.productionTip = </span><span style="color:#0000ff">false</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// instanciation projet [App]</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// instanciación del proyecto [App]</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">new</span><span style="color:#000000"> Vue({</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  render: h =&gt; h(App),</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">}).$mount(</span><span style="color:#a31515">&#x27;#app&#x27;</span><span style="color:#000000">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">}).$mount(&#x27;#app&#x27;)</span></span>
 </code></pre></div>
 
 <p><strong>Comentarios</strong></p>
 <ul>
-  <li>línea 2: el objeto<b> [Vue] </b>lo proporciona el marco<b> [vue.js]</b>;
+  <li>línea 2: el objeto <b>[Vue] </b>es proporcionado por el marco <b>[vue.js]</b>;
   </li>
-  <li>línea 3: el objeto<b> [App] </b>lo proporciona el archivo<b> [vuejs-01/App.vue]</b>;
+  <li>línea 3: el objeto <b>[App] </b>es proporcionado por el archivo <b>[vuejs-01/App.vue]</b>;
   </li>
-  <li>línea 6: configuración del objeto<b> [Vue]</b>;
+  <li>línea 6: configuración del objeto <b>[Vue]</b>;
   </li>
-  <li>Líneas 9-11: Estas son las líneas que:
+  <li>líneas 9-11: estas son las líneas que:
     <ul>
-      <li>generan el código HTML de la aplicación. Línea 10: el archivo<b> [App.vue] </b>lo genera;
+      <li>generan el código HTML de la aplicación. En la línea 10, es el archivo <b>[App.vue] </b>el que lo genera;
       </li>
-      <li>carguen el código HTML generado en la línea 10 en la sección<b> [&lt;div id=&#x27;app&#x27;&gt;&lt;/div&gt;] </b>del archivo<b> [public/index.html]</b>;
+      <li>carguen el código HTML generado en la línea 10 en la sección <b>[&lt;div id=’app’&gt;&lt;/div&gt;] </b>del archivo <b>[public/index.html]</b>;
       </li>
     </ul>
   </li>
 </ul>
 
-<p>Cualquier proyecto <strong>[Vue.js]</strong> puede mantener el archivo <strong>[index.html]</strong> tal cual.</p>
+<p>Cualquier proyecto <strong>[Vue.js]</strong> puede conservar el archivo <strong>[index.html]</strong> tal cual.</p>
 <p>El archivo <strong>[App.vue]</strong> del proyecto inicial <strong>[vuejs-00]</strong> se simplifica de la siguiente manera en el proyecto <strong>[vuejs-01]</strong>:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span><span style="color:#800000">template</span><span style="color:#0000ff">&gt;</span></span></span>
@@ -949,10 +951,10 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">&lt;</span><span style="color:#800000">HelloWorld</span><span style="color:#000000"> </span><span style="color:#ff0000">msg</span><span style="color:#0000ff">=&quot;Notre première application Vue.js&quot;</span><span style="color:#000000"> </span><span style="color:#0000ff">/&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">&lt;/</span><span style="color:#800000">div</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;/</span><span style="color:#800000">template</span><span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span><span style="color:#800000">script</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> HelloWorld </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#a31515">&quot;./components/HelloWorld.vue&quot;</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">export</span><span style="color:#000000"> </span><span style="color:#0000ff">default</span><span style="color:#000000"> {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  name: </span><span style="color:#a31515">&quot;app&quot;</span><span style="color:#000000">,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  components: {</span></span>
@@ -964,50 +966,50 @@
 
 <p><strong>Comentarios</strong></p>
 <ul>
-  <li>Un fragmento<b> [.vue] </b>consta de un máximo de tres secciones:
+  <li>Un fragmento <b>[.vue] </b>consta de un máximo de tres secciones:
     <ul>
-      <li><b>[&lt;template&gt;...&lt;/template&gt;] </b>: código HTML;
+      <li><b>[&lt;template&gt;...&lt;/template&gt;]</b>: del código HTML;
       </li>
-      <li><b>[&lt;script&gt;...&lt;/script&gt;] </b>: código JavaScript asociado al código HTML;
+      <li><b>[&lt;script&gt;...&lt;/script&gt;]</b>: el código JavaScript asociado al código HTML;
       </li>
-      <li><b>[&lt;style&gt;...&lt;/style&gt;]</b>: los estilos CSS asociados al código HTML;
+      <li><b>[&lt;style&gt;...&lt;/style&gt;]</b>: el estilo CSS asociado al código HTML;
       </li>
     </ul>
   </li>
 </ul>
 
-<p>Aquí no tenemos una sección <strong>[style]</strong>.</p>
+<p>Aquí no tenemos ninguna sección <strong>[style]</strong>.</p>
 <ul>
-  <li>líneas 1–6: el código HTML del fragmento (página, componente, vista, ...);
+  <li>líneas 1-6: el código HTML del fragmento (página, componente, vista, ...);
   </li>
-  <li>líneas 2-5: la sección<b> [template] </b>solo puede contener un elemento. Por lo general, colocamos una sección<b> [div] </b>que abarca todo el HTML del fragmento. También podemos colocar una etiqueta &lt;template&gt;;
+  <li>líneas 2-5: la sección <b>[template] </b>solo puede contener un elemento. Por lo general, se incluye una sección <b>[div] </b>que abarca todo el HTML del fragmento. También se puede incluir una etiqueta &lt;template&gt;;
   </li>
   <li>línea 3: una imagen;
   </li>
 </ul>
 
-<p><img src="images/10000000000001370000011D7170BF2C.png" width="109" height="100" style="width:2.88cm;height:2.639cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001370000011D7170BF2C.png" /></p>
+<p><img src="images/10000000000001370000011D7170BF2C.png" width="109" height="100" style="width:2.88cm;height:2.641cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001370000011D7170BF2C.png" /></p>
 <ul>
-  <li>línea 4: un componente llamado <b>[HelloWorld]</b>. El principio de <b>[Vue.js] </b>consiste en crear páginas web utilizando fragmentos definidos en archivos<b> [.vue]</b>, como <b>[App.vue] </b>en este caso. Este componente está definido por el archivo<b> [HelloWorld.vue] </b>definido en la línea 9 del script JavaScript asociado;
+  <li>línea 4: un componente denominado <b>[HelloWorld]</b>. El principio de <b>[Vue.js] </b>consiste en construir páginas web utilizando fragmentos definidos en archivos <b>[.vue], </b>como aquí <b>[App.vue]</b>. Este componente está definido por el archivo <b>[HelloWorld.vue], </b>definido en la línea 9 del script jS asociado;
   </li>
-  <li>línea 4: un componente puede aceptar parámetros. El parámetro aquí es el atributo<b> [msg]</b>;
+  <li>línea 4: un componente puede aceptar parámetros. El parámetro es aquí el atributo <b>[msg]</b>;
   </li>
-  <li>líneas 8–17: el script JavaScript para el fragmento (o componente);
+  <li>líneas 8-17: el script jS del fragmento (o componente);
   </li>
-  <li>línea 9: para utilizar el componente<b> [HelloWorld] </b>dentro del componente<b> [App]</b>, su definición debe importarse a la sección<b> [script]</b>;
+  <li>línea 9: para poder utilizar el componente <b>[HelloWorld] </b>en el componente <b>[App]</b>, es necesario importar su definición en la parte <b>[script]</b>;
   </li>
   <li>líneas 11-16: el script define un objeto y lo exporta para que esté disponible externamente;
   </li>
-  <li>línea 12: el atributo<b> [name] </b>define el nombre del componente exportado;
+  <li>línea 12: el atributo <b>[name] </b>define el nombre del componente exportado;
   </li>
-  <li>líneas 13–15: el atributo<b> [components] </b>enumera los componentes utilizados por el componente<b> [App]</b>. Se exportan junto con él;
+  <li>líneas 13-15: el atributo <b>[components] </b>enumera los componentes utilizados por el componente <b>[App]</b>. Se exportan junto con él;
   </li>
 </ul>
 
-<p>Línea 9: El componente <strong>[HelloWorld]</strong> no tiene por qué tener el mismo nombre que el archivo que lo define. Podría importarse como <strong>[X]</strong> y exportarse como el componente <strong>[Bonjour]</strong>:</p>
+<p>Línea 9: no es obligatorio que el componente <strong>[HelloWorld]</strong> tenga el mismo nombre que el archivo que lo define. Se podría importar como <strong>[X]</strong> y exportarlo como componente <strong>[Bonjour]</strong>:</p>
 <p><img src="images/10000000000003F700000322A4C5E0AD.png" width="355" height="281" style="width:9.402cm;height:7.43cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000003F700000322A4C5E0AD.png" /></p>
 <ul>
-  <li>Línea 14: El componente<b> [X] </b>se exporta con el nombre <b>[Bonjour]</b>. A continuación, se utiliza con ese nombre en la línea 4;
+  <li>línea 14: el componente <b>[X] </b>se exporta con el nombre <b>[Bonjour]</b>. A continuación, se utiliza con ese nombre, línea 4;
   </li>
 </ul>
 
@@ -1019,10 +1021,10 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">&lt;</span><span style="color:#800000">HelloWorld</span><span style="color:#000000"> </span><span style="color:#ff0000">msg</span><span style="color:#0000ff">=&quot;Notre première application Vue.js&quot;</span><span style="color:#000000"> </span><span style="color:#0000ff">/&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">&lt;/</span><span style="color:#800000">div</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;/</span><span style="color:#800000">template</span><span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span><span style="color:#800000">script</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> HelloWorld </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#a31515">&quot;./components/HelloWorld.vue&quot;</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">export</span><span style="color:#000000"> </span><span style="color:#0000ff">default</span><span style="color:#000000"> {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  name: </span><span style="color:#a31515">&quot;app&quot;</span><span style="color:#000000">,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  components: {</span></span>
@@ -1032,8 +1034,8 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;/</span><span style="color:#800000">script</span><span style="color:#0000ff">&gt;</span></span></span>
 </code></pre></div>
 
-<p>La línea 14 es una forma abreviada del código <strong>[HelloWorld : HelloWorld]</strong>: el componente <strong>[HelloWorld]</strong> (a la derecha, importado en la línea 9) se exporta con el nombre <strong>[HelloWorld]</strong> (a la izquierda).</p>
-<p><img src="images/10000000000001350000014894FDE6BC.png" width="108" height="115" style="width:2.859cm;height:3.036cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001350000014894FDE6BC.png" /></p>
+<p>La línea 14 es un atajo para el código <strong>[HelloWorld : HelloWorld]</strong>: el componente <strong>[HelloWorld]</strong> (a la derecha, importado en la línea 9) se exporta con el nombre <strong>[HelloWorld]</strong> (a la izquierda).</p>
+<p><img src="images/10000000000001350000014894FDE6BC.png" width="108" height="115" style="width:2.859cm;height:3.039cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001350000014894FDE6BC.png" /></p>
 <p>Simplificamos el componente <strong>[HelloWorld.vue]</strong> de la siguiente manera:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span><span style="color:#800000">template</span><span style="color:#0000ff">&gt;</span></span></span>
@@ -1041,7 +1043,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">&lt;</span><span style="color:#800000">h1</span><span style="color:#0000ff">&gt;</span><span style="font-weight:bold;color:#000000">{{</span><span style="color:#000000"> </span><span style="color:#800080">msg</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#000000">}}</span><span style="color:#0000ff">&lt;/</span><span style="color:#800000">h1</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">&lt;/</span><span style="color:#800000">div</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;/</span><span style="color:#800000">template</span><span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span><span style="color:#800000">script</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">export</span><span style="color:#000000"> </span><span style="color:#0000ff">default</span><span style="color:#000000"> {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  name: </span><span style="color:#a31515">&quot;HelloWorld&quot;</span><span style="color:#000000">,</span></span></span>
@@ -1054,11 +1056,11 @@
 
 <p><strong>Comentarios</strong></p>
 <ul>
-  <li>El componente<b> [HelloWorld] </b>tiene la misma estructura de archivos que el componente principal <b>[App]</b>;
+  <li>el componente <b>[HelloWorld] </b>tiene la misma estructura de archivo que el componente principal <b>[App]</b>;
   </li>
-  <li>línea 3: evalúa una expresión JavaScript, en este caso la expresión <b>[msg]</b>;
+  <li>línea 3: aquí tenemos una evaluación de una expresión JavaScript, en este caso la expresión <b>[msg]</b>;
   </li>
-  <li>líneas 10-12: definen las propiedades del componente, más concretamente sus parámetros. Cuando el componente<b> [App] </b>instanció un componente<b> [HelloWorld]</b>, lo hizo utilizando la siguiente sintaxis:
+  <li>líneas 10-12: definen las propiedades del componente, más concretamente sus parámetros. Cuando el componente <b>[App] </b>instanció un componente <b>[HelloWorld]</b>, lo hizo con la siguiente sintaxis:
   </li>
 </ul>
 
@@ -1066,7 +1068,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span><span style="color:#800000">HelloWorld</span><span style="color:#000000"> </span><span style="color:#ff0000">msg</span><span style="color:#0000ff">=&quot;Notre première application Vue.js&quot;</span><span style="color:#000000"> </span><span style="color:#0000ff">/&gt;</span></span></span>
 </code></pre></div>
 
-<p>El componente <strong>[HelloWorld]</strong> se instancia asignando un valor al parámetro (atributo) <strong>[msg]</strong>. Si observamos la <strong>[plantilla]</strong> del componente <strong>[HelloWorld]</strong>, queda así:</p>
+<p>El componente <strong>[HelloWorld]</strong> se instancia asignando un valor al parámetro (atributo) <strong>[msg]</strong>. Si seguimos el <strong>[template]</strong> del componente <strong>[HelloWorld]</strong>, este se convierte en:</p>
 <div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-html">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span><span style="color:#800000">div</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">&lt;</span><span style="color:#800000">h1</span><span style="color:#0000ff">&gt;Notre première application Vue.js&lt;/</span><span style="color:#800000">h1</span><span style="color:#0000ff">&gt;</span></span></span>
@@ -1074,17 +1076,17 @@
 </code></pre></div>
 
 <ul>
-  <li>líneas 7–14: las propiedades del componente definidas como un objeto que se exporta;
+  <li>líneas 7-14: las propiedades del componente definidas en forma de un objeto que se exporta;
     <ul>
       <li>línea 9: el componente se exporta con el nombre <b>[HelloWorld]</b>;
       </li>
-      <li>líneas 10–12: sus parámetros se definen mediante la propiedad<b> [props]</b>;
+      <li>líneas 10-12: sus parámetros se definen mediante la propiedad <b>[props]</b>;
       </li>
     </ul>
   </li>
 </ul>
 
-<p>En definitiva, si combinamos las plantillas de los dos componentes <strong>[App, HelloWorld]</strong> utilizados, el archivo <strong>[index.html]</strong> que se mostrará será el siguiente:</p>
+<p>Finalmente, si se combinan las plantillas de los dos componentes <strong>[App, HelloWorld]</strong> utilizados, el archivo <strong>[index.html]</strong> que se mostrará será el siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span><span style="color:#800000">!DOCTYPE</span><span style="color:#000000"> </span><span style="color:#ff0000">html</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span><span style="color:#800000">html</span><span style="color:#000000"> </span><span style="color:#ff0000">lang</span><span style="color:#0000ff">=&quot;en&quot;&gt;</span></span></span>
@@ -1108,28 +1110,28 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;/</span><span style="color:#800000">html</span><span style="color:#0000ff">&gt;</span></span></span>
 </code></pre></div>
 
-<p>Iniciamos la aplicación modificando el comando <strong>[serve] [1]</strong> en el archivo <strong>[package.json]</strong>:</p>
-<p><img src="images/100000000000081C0000029C213051F8.png" width="623" height="200" style="width:16.482cm;height:5.302cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000081C0000029C213051F8.png" /></p>
+<p>Iniciamos la aplicación modificando el comando <strong>[serve] [1]</strong> del archivo <strong>[package.json]</strong>:</p>
+<p><img src="images/100000000000081C0000029C213051F8.png" width="623" height="200" style="width:16.482cm;height:5.3cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000081C0000029C213051F8.png" /></p>
 <p>La página que se muestra es entonces <strong>[2]</strong>.</p>
 <p>Ahora veamos el código de esta página:</p>
 <p><img src="images/100000000000077B00000295864F5236.png" width="670" height="231" style="width:17.731cm;height:6.121cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000077B00000295864F5236.png" /></p>
 <ul>
-  <li>En <b>[1]</b>, <b>haz clic con el botón derecho</b>;
+  <li>en <b>[1]</b>, hacer <b>[clic droit]</b>;
   </li>
-  <li>en <b>[2]</b>, el código fuente de la página. Podemos ver que este es el código del archivo<b> [index.html] </b>inicial, y eso no es lo que se mostró. De hecho, fue la página<b> [index.html] </b>la que se cargó inicialmente. Luego, de forma dinámica, el código JavaScript modificó esta página, pero eso no se nos muestra;
+  <li>en <b>[2]</b>, el código fuente de la página. Vemos que es el código del archivo inicial <b>[index.html] </b>y no es eso lo que se ha mostrado. Efectivamente, la página <b>[index.html]</b> fue la que se cargó inicialmente. A continuación, de forma dinámica, el código JavaScript modificó esta página, pero eso no se nos muestra;
   </li>
 </ul>
 
-<p>Cuando las páginas se generan dinámicamente mediante JavaScript, la opción <strong>[2]</strong> no sirve de nada. Debes ir a las herramientas del navegador (F12 en Firefox) para ver el código de la página que se muestra actualmente:</p>
-<p><img src="images/10000000000003D700000423F1048BC4.png" width="344" height="371" style="width:9.102cm;height:9.805cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000003D700000423F1048BC4.png" /></p>
+<p>Cuando las páginas se generan dinámicamente mediante JavaScript, la opción <strong>[2]</strong> no sirve de nada. Hay que ir a las herramientas del navegador (F12 en Firefox) para ver el código de la página que se muestra actualmente:</p>
+<p><img src="images/10000000000003D700000423F1048BC4.png" width="344" height="371" style="width:9.102cm;height:9.813cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000003D700000423F1048BC4.png" /></p>
 <ul>
-  <li>en <b>[1]</b>, el inspector DOM (Modelo de Objetos del Documento) del documento mostrado;
+  <li>en <b>[1]</b>, el inspector del DOM (Document Object Model) del documento mostrado;
   </li>
-  <li>en <b>[2]</b>, lo que contiene realmente este DOM;
+  <li>en <b>[2]</b>, lo que realmente contiene este DOM;
   </li>
-  <li><b>[3-4]</b>, herramientas que utilizaremos para ver los objetos JavaScript utilizados por el marco<b> [Vue.js]</b>;
+  <li><b>[3-4]</b>, las herramientas que utilizaremos para visualizar los objetos JavaScript utilizados por el framework <b>[Vue.js]</b>;
   </li>
-  <li><b>[4] </b>es una extensión (en este caso para Firefox) para depurar aplicaciones<b> [Vue.js]</b>:
+  <li><b>[4] </b>es una extensión (en este caso para Firefox) para depurar aplicaciones <b>[Vue.js]</b>:
     <ul>
       <li>para Firefox: <b>[https://addons.mozilla.org/fr/firefox/addon/vue-js-devtools/]</b>;
       </li>
@@ -1139,31 +1141,31 @@
   </li>
 </ul>
 
-<p>Examinemos la pestaña <strong>[Vue] [4]</strong>:</p>
-<p><img src="images/10000000000007F70000028B2332E881.png" width="612" height="195" style="width:16.18cm;height:5.166cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000007F70000028B2332E881.png" /></p>
-<p>La vista <strong>[1-4]</strong> nos muestra la estructura <strong>[Vue.js]</strong> del documento: la raíz del documento <strong>[2]</strong> (index.html) contiene el componente <strong>[App]</strong> (3), que a su vez contiene el componente <strong>[HelloWorld]</strong> (4). Al hacer clic en <strong>[4]</strong> se muestran las propiedades del componente <strong>[HelloWorld] [5]</strong>.</p>
-<p>En <strong>[4]</strong> (a la derecha), vemos el indicador <strong>[$vm0]</strong>. Este es el nombre de la variable que podemos utilizar en la consola de JavaScript <strong>[6]</strong> para referirnos al objeto <strong>[HelloWorld]</strong>. Hagámoslo:</p>
-<p><img src="images/100000000000050D00000364B1481999.png" width="452" height="304" style="width:11.972cm;height:8.036cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000050D00000364B1481999.png" /></p>
+<p>Veamos la pestaña <strong>[Vue] [4]</strong>:</p>
+<p><img src="images/10000000000007F70000028B2332E881.png" width="612" height="195" style="width:16.18cm;height:5.172cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000007F70000028B2332E881.png" /></p>
+<p>La vista <strong>[1-4]</strong> nos muestra la estructura <strong>[Vue.js]</strong> del documento: la raíz del documento <strong>[2]</strong> (index.html) incluye el componente <strong>[App]</strong> (3), que a su vez incluye el componente <strong>[HelloWorld]</strong> (4). Al hacer clic en <strong>[4],</strong> aparecen las propiedades del componente <strong>[HelloWorld] [5]</strong>.</p>
+<p>En <strong>[4]</strong> (a la derecha) se ve el indicador <strong>[$vm0]</strong>. Es el nombre de la variable que se puede utilizar en la consola JavaScript <strong>[6]</strong> para designar el objeto <strong>[HelloWorld]</strong>. Hagámoslo:</p>
+<p><img src="images/100000000000050D00000364B1481999.png" width="452" height="304" style="width:11.972cm;height:8.042cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000050D00000364B1481999.png" /></p>
 <ul>
-  <li>En <b>[2]</b>, evaluamos la expresión <b>[$vm0]</b>, lo que muestra su estructura. Normalmente, no necesitaremos utilizar esta estructura directamente;
+  <li>en <b>[2]</b>, evaluamos la expresión <b>[$vm0]</b>, lo que tiene como efecto mostrar su estructura. Normalmente no tendremos que utilizar directamente esta estructura;
   </li>
 </ul>
 
-<p>Terminemos demostrando la capacidad de <strong>[recarga en caliente]</strong> del comando <strong>[serve]</strong> utilizado para ejecutar el proyecto:</p>
+<p>Terminemos mostrando la capacidad de <strong>[hot reload]</strong> del comando <strong>[serve]</strong> utilizado para ejecutar el proyecto:</p>
 <ul>
-  <li>En <b>[App.vue]</b>, cambia el mensaje que se muestra por <b>[HelloWorld]</b>:
+  <li>en <b>[App.vue]</b>, modifique el mensaje mostrado por <b>[HelloWorld]</b>:
   </li>
 </ul>
 
-<p><img src="images/1000000000000811000002A06D4FC083.png" width="620" height="202" style="width:16.392cm;height:5.334cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000811000002A06D4FC083.png" /></p>
+<p><img src="images/1000000000000811000002A06D4FC083.png" width="620" height="201" style="width:16.392cm;height:5.33cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000811000002A06D4FC083.png" /></p>
 <ul>
-  <li>En <b>[1]</b>, modificamos el mensaje que se muestra;
+  <li>en <b>[1]</b>, se modifica el mensaje que se muestra;
   </li>
-  <li>en <b>[2-3]</b>, la página se actualiza automáticamente sin que tengamos que hacer nada;
+  <li>en <b>[2-3]</b>, la página se actualiza automáticamente sin que tengamos que intervenir;
   </li>
 </ul>
 
-<p>Ahora crearemos varios proyectos <strong>[vuejs-xx]</strong> para ilustrar las características clave de <strong>[Vue.js]</strong>. Por «clave» nos referimos a «características que utilizaremos en el cliente <strong>[Vue.js]</strong> del servidor de cálculo de impuestos». Se omitirán otras características «clave» si no se utilizan en el cliente. Por lo tanto, esto no pretende ser una presentación exhaustiva de <strong>[Vue.js]</strong>.</p>
+<p>Ahora vamos a crear varios proyectos <strong>[vuejs-xx]</strong> para ilustrar los puntos importantes de <strong>[Vue.js]</strong>. Por «importantes» hay que entender «que vamos a utilizar en el cliente <strong>[vue.js]</strong> del servidor de cálculo de impuestos». Otros puntos «importantes» se omitirán si no se utilizan en el cliente. Por lo tanto, no se realizará una presentación exhaustiva de <strong>[vue.js]</strong>.</p>
 
 
 

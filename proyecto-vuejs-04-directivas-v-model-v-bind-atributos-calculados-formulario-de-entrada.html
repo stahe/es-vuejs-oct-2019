@@ -12,7 +12,7 @@
         <meta name="author" content="Serge Tahé">
       
       
-        <link rel="canonical" href="https://stahe.github.io/es-vuejs-oct-2019/proyecto-vuejs-04-directivas-v-model-v-bind-propiedades-calculadas-formulario-de-entrada.html">
+        <link rel="canonical" href="https://stahe.github.io/es-vuejs-oct-2019/proyecto-vuejs-04-directivas-v-model-v-bind-atributos-calculados-formulario-de-entrada.html">
       
       
         <link rel="prev" href="proyecto-vuejs-03-gestion-de-eventos.html">
@@ -29,7 +29,7 @@
     
     
       
-        <title>6. proyecto [vuejs-04]: directivas [v-model, v-bind], propiedades calculadas, formulario de entrada - Una introducción al marco Vue.js a través de ejemplos</title>
+        <title>6. proyecto [vuejs-04]: directivas [v-model, v-bind], atributos calculados, formulario de entrada - Una introducción al marco Vue.js a través de ejemplos</title>
       
     
     
@@ -56,6 +56,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -92,7 +94,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#6-proyecto-vuejs-04-directivas-v-model-v-bind-propiedades-calculadas-formulario-de-entrada" class="md-skip">
+        <a href="#6-proyecto-vuejs-04-directivas-v-model-v-bind-atributos-calculados-formulario-de-entrada" class="md-skip">
           Skip to content
         </a>
       
@@ -128,7 +130,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              6. proyecto [vuejs-04]: directivas [v-model, v-bind], propiedades calculadas, formulario de entrada
+              6. proyecto [vuejs-04]: directivas [v-model, v-bind], atributos calculados, formulario de entrada
             
           </span>
         </div>
@@ -330,14 +332,14 @@
   
   
     <li class="md-nav__item">
-      <a href="configuracion-de-un-entorno-de-desarrollo.html" class="md-nav__link">
+      <a href="creacion-de-un-entorno-de-trabajo.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    2. Configuración de un entorno de desarrollo
+    2. Creación de un entorno de trabajo
   
 
     
@@ -357,14 +359,14 @@
   
   
     <li class="md-nav__item">
-      <a href="proyecto-vuejs-01-conceptos-basicos.html" class="md-nav__link">
+      <a href="proyecto-vuejs-01-los-fundamentos.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    3. Proyecto [vuejs-01]: Conceptos básicos
+    3. proyecto [vuejs-01]: los fundamentos
   
 
     
@@ -384,14 +386,14 @@
   
   
     <li class="md-nav__item">
-      <a href="proyecto-vuejs-02-uso-del-marco-css-bootstrap.html" class="md-nav__link">
+      <a href="proyecto-vuejs-02-uso-del-framework-bootstrap.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4. Proyecto [vuejs-02]: Uso del marco CSS Bootstrap
+    4. Proyecto [vuejs-02]: uso del framework Bootstrap
   
 
     
@@ -418,7 +420,7 @@
   <span class="md-ellipsis">
     
   
-    5. Proyecto [vuejs-03]: Gestión de eventos
+    5. Proyecto [vuejs-03]: gestión de eventos
   
 
     
@@ -454,7 +456,7 @@
   <span class="md-ellipsis">
     
   
-    6. proyecto [vuejs-04]: directivas [v-model, v-bind], propiedades calculadas, formulario de entrada
+    6. proyecto [vuejs-04]: directivas [v-model, v-bind], atributos calculados, formulario de entrada
   
 
     
@@ -465,14 +467,14 @@
           <span class="md-nav__icon md-icon"></span>
         </label>
       
-      <a href="proyecto-vuejs-04-directivas-v-model-v-bind-propiedades-calculadas-formulario-de-entrada.html" class="md-nav__link md-nav__link--active">
+      <a href="proyecto-vuejs-04-directivas-v-model-v-bind-atributos-calculados-formulario-de-entrada.html" class="md-nav__link md-nav__link--active">
         
   
   
   <span class="md-ellipsis">
     
   
-    6. proyecto [vuejs-04]: directivas [v-model, v-bind], propiedades calculadas, formulario de entrada
+    6. proyecto [vuejs-04]: directivas [v-model, v-bind], atributos calculados, formulario de entrada
   
 
     
@@ -531,10 +533,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#64-ejecutar-el-proyecto" class="md-nav__link">
+  <a href="#64-ejecucion-del-proyecto" class="md-nav__link">
     <span class="md-ellipsis">
       
-        6.4. Ejecutar el proyecto
+        6.4. Ejecución del proyecto
       
     </span>
   </a>
@@ -563,7 +565,7 @@
   <span class="md-ellipsis">
     
   
-    7. Proyecto [vuejs-05]: directiva [v-for]
+    7. proyecto [vuejs-05]: directiva [v-for]
   
 
     
@@ -583,14 +585,14 @@
   
   
     <li class="md-nav__item">
-      <a href="proyecto-vuejs-06-diseno-de-una-vista-con-slots.html" class="md-nav__link">
+      <a href="proyecto-vuejs-06-diseno-de-una-vista-con-ranuras.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    8. proyecto [vuejs-06]: diseño de una vista con slots
+    8. proyecto [vuejs-06]: diseño de una vista con ranuras
   
 
     
@@ -617,7 +619,7 @@
   <span class="md-ellipsis">
     
   
-    9. proyecto [vuejs-07]: propagación de eventos en la jerarquía de componentes
+    9. Proyecto [vuejs-07]: propagación de eventos en la jerarquía de componentes
   
 
     
@@ -644,7 +646,7 @@
   <span class="md-ellipsis">
     
   
-    10. Proyecto [vuejs-08]: Eventos independientes de la jerarquía de componentes, ciclo de vida de los componentes
+    10. Proyecto [vuejs-08]: eventos independientes de la jerarquía de componentes, ciclo de vida de los componentes
   
 
     
@@ -664,14 +666,14 @@
   
   
     <li class="md-nav__item">
-      <a href="proyecto-vuejs-09-uso-de-un-complemento-eventbus.html" class="md-nav__link">
+      <a href="proyecto-vuejs-09-uso-de-un-plugin-eventbus.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    11. Proyecto [vuejs-09]: Uso de un complemento [eventBus]
+    11. Proyecto [vuejs-09]: uso de un plugin [eventBus]
   
 
     
@@ -691,14 +693,14 @@
   
   
     <li class="md-nav__item">
-      <a href="proyecto-vuejs-10-plugin-dao-solicitudes-http-asincronas.html" class="md-nav__link">
+      <a href="proyecto-vuejs-10-plugin-dao-solicitudes-asincronas-http.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    12. Proyecto [vuejs-10]: plugin [dao], solicitudes HTTP asíncronas
+    12. Proyecto [vuejs-10]: plugin [dao], solicitudes asíncronas HTTP
   
 
     
@@ -772,14 +774,14 @@
   
   
     <li class="md-nav__item">
-      <a href="proyecto-vuejs-13-actualizacion-de-un-componente-mediante-una-sesion.html" class="md-nav__link">
+      <a href="proyecto-vuejs-13-actualizacion-de-un-componente-uso-de-una-sesion.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    15. Proyecto [vuejs-13]: Actualización de un componente mediante una sesión
+    15. proyecto [vuejs-13]: actualización de un componente, uso de una sesión
   
 
     
@@ -806,7 +808,7 @@
   <span class="md-ellipsis">
     
   
-    16. Proyecto [vuejs-14]: Hacer que la sesión sea reactiva
+    16. Proyecto [vuejs-14]: hacer que la sesión sea reactiva
   
 
     
@@ -833,7 +835,7 @@
   <span class="md-ellipsis">
     
   
-    17. Proyecto [vuejs-15]: Uso del complemento [Vuex]
+    17. Proyecto [vuejs-15]: uso del complemento [Vuex]
   
 
     
@@ -880,14 +882,14 @@
   
   
     <li class="md-nav__item">
-      <a href="mejoras-en-el-cliente-de-vuejs.html" class="md-nav__link">
+      <a href="mejoras-del-cliente-vuejs.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    19. Mejoras en el cliente de Vue.js
+    19. Mejoras del cliente Vue.js
   
 
     
@@ -944,21 +946,21 @@
 
 
 
-<p><a id="refheadingtoc2479732728496130"></a></p>
-<h1 id="6-proyecto-vuejs-04-directivas-v-model-v-bind-propiedades-calculadas-formulario-de-entrada">6. <span style="color: #365f91"><strong>proyecto</strong> [vuejs-04]<strong>: directivas</strong> [v-model, v-bind]<strong>, propiedades calculadas, formulario de entrada</strong></span></h1>
-<p>La estructura de directorios del proyecto <strong>[vuejs-04]</strong> es la siguiente:</p>
-<p><img src="images/100000000000011F000001009A483751.png" width="101" height="90" style="width:2.662cm;height:2.374cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000011F000001009A483751.png" /></p>
-<p><a id="refheadingtoc2479752728496130"></a></p>
+<p><span id="refheadingtoc2479732728496130" name="refheadingtoc2479732728496130" class="odt-bookmark-anchor"></span></p>
+<h1 id="6-proyecto-vuejs-04-directivas-v-model-v-bind-atributos-calculados-formulario-de-entrada">6. <span style="color: #365f91"><strong>proyecto</strong> [vuejs-04]<strong>: directivas</strong> [v-model, v-bind]<strong>, atributos calculados, formulario de entrada</strong></span></h1>
+<p>La estructura del proyecto <strong>[vuejs-04]</strong> es la siguiente:</p>
+<p><img src="images/100000000000011F000001009A483751.png" width="101" height="90" style="width:2.662cm;height:2.371cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000011F000001009A483751.png" /></p>
+<p><span id="refheadingtoc2479752728496130" name="refheadingtoc2479752728496130" class="odt-bookmark-anchor"></span></p>
 <h2 id="61-el-script-principal-mainjs">6.1. <span style="color: #4f81bd"><strong>El script principal</strong> [main.js]</span></h2>
 <p>Es el mismo que en el ejemplo anterior.</p>
-<p><a id="refheadingtoc2479772728496130"></a></p>
+<p><span id="refheadingtoc2479772728496130" name="refheadingtoc2479772728496130" class="odt-bookmark-anchor"></span></p>
 <h2 id="62-el-componente-principal-app">6.2. <span style="color: #4f81bd"><strong>El componente principal</strong> [App]</span></h2>
 <p>El código de <strong>[App.vue]</strong> es el siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span><span style="color:#800000">template</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">&lt;</span><span style="color:#800000">b-container</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">&lt;</span><span style="color:#800000">b-card</span><span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">&lt;!-- message de présentation --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">&lt;!-- mensaje de presentación --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#0000ff">&lt;</span><span style="color:#800000">b-row</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">&lt;</span><span style="color:#800000">b-col</span><span style="color:#000000"> </span><span style="color:#ff0000">cols</span><span style="color:#0000ff">=&quot;8&quot;&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">          </span><span style="color:#0000ff">&lt;</span><span style="color:#800000">b-alert</span><span style="color:#000000"> </span><span style="color:#ff0000">show</span><span style="color:#000000"> </span><span style="color:#ff0000">variant</span><span style="color:#0000ff">=&quot;success&quot;</span><span style="color:#000000"> </span><span style="color:#ff0000">align</span><span style="color:#0000ff">=&quot;center&quot;&gt;</span></span></span>
@@ -970,11 +972,11 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">&lt;/</span><span style="color:#800000">b-card</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">&lt;/</span><span style="color:#800000">b-container</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;/</span><span style="color:#800000">template</span><span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span><span style="color:#800000">script</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">import</span><span style="color:#000000"> Form </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#a31515">&quot;./components/Form.vue&quot;</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">export</span><span style="color:#000000"> </span><span style="color:#0000ff">default</span><span style="color:#000000"> {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    name: </span><span style="color:#a31515">&quot;app&quot;</span><span style="color:#000000">,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    components: {</span></span>
@@ -985,15 +987,15 @@
 </code></pre></div>
 
 <p>El componente <strong>[App.vue]</strong> utiliza el nuevo componente <strong>[Form]</strong> (líneas 12, 19, 24).</p>
-<p><a id="refheadingtoc2479792728496130"></a></p>
+<p><span id="refheadingtoc2479792728496130" name="refheadingtoc2479792728496130" class="odt-bookmark-anchor"></span></p>
 <h2 id="63-el-componente-form">6.3. <span style="color: #4f81bd"><strong>El componente</strong> [Form]</span></h2>
 <p>El código del componente <strong>[Form]</strong> es el siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span><span style="color:#800000">template</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">&lt;</span><span style="color:#800000">div</span><span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- form --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- formulario --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">&lt;</span><span style="color:#800000">b-form</span><span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">&lt;!-- form elements --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">&lt;!-- elementos del formulario --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#0000ff">&lt;</span><span style="color:#800000">b-row</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">&lt;</span><span style="color:#800000">b-col</span><span style="color:#000000"> </span><span style="color:#ff0000">cols</span><span style="color:#0000ff">=&quot;4&quot;&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">          </span><span style="color:#0000ff">&lt;</span><span style="color:#800000">b-card</span><span style="color:#000000"> </span><span style="color:#ff0000">bg-variant</span><span style="color:#0000ff">=&quot;light&quot;&gt;</span></span></span>
@@ -1005,7 +1007,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                       </span><span style="color:#ff0000">v-bind:state</span><span style="color:#0000ff">=&quot;enfantsValide&quot;</span><span style="color:#000000"> </span><span style="color:#0000ff">/&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">              </span><span style="color:#0000ff">&lt;</span><span style="color:#800000">b-form-invalid-feedback</span><span style="color:#000000"> </span><span style="color:#ff0000">:state</span><span style="color:#0000ff">=&quot;enfantsValide&quot;&gt;</span><span style="color:#000000">Vous devez saisir un nombre positif ou nul</span><span style="color:#0000ff">&lt;/</span><span style="color:#800000">b-form-invalid-feedback</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000ff">&lt;/</span><span style="color:#800000">b-form-group</span><span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000">&lt;!-- button --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000">&lt;!-- botón --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000ff">&lt;</span><span style="color:#800000">b-button</span><span style="color:#000000"> </span><span style="color:#ff0000">variant</span><span style="color:#0000ff">=&quot;primary&quot;</span><span style="color:#000000"> </span><span style="color:#ff0000">:disabled</span><span style="color:#0000ff">=&quot;formInvalide&quot; </span><span style="color:#ff0000">@click</span><span style="color:#0000ff">=&quot;doSomething&quot;&gt;</span><span style="color:#000000">Valider</span><span style="color:#0000ff">&lt;/</span><span style="color:#800000">b-button</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">          </span><span style="color:#0000ff">&lt;/</span><span style="color:#800000">b-card</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">&lt;/</span><span style="color:#800000">b-col</span><span style="color:#0000ff">&gt;</span></span></span>
@@ -1020,35 +1022,35 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">&lt;/</span><span style="color:#800000">b-row</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">&lt;/</span><span style="color:#800000">div</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;/</span><span style="color:#800000">template</span><span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;!-- script --&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span><span style="color:#800000">script</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">export</span><span style="color:#000000"> </span><span style="color:#0000ff">default</span><span style="color:#000000"> {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// nom</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// nombre</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    name: </span><span style="color:#a31515">&quot;Form&quot;</span><span style="color:#000000">,</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// attributs statiques du composant</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// atributos estáticos del componente</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    data() {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#0000ff">return</span><span style="color:#000000"> {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">// nbre d&#x27;enfants</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">// número de hijos</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        enfants: </span><span style="color:#a31515">&quot;&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      };</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    },</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// attributs calculés</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// atributos calculados</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    computed: {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// attribut [formInvalide]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// atributo [formInvalide]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      formInvalide() {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">return</span><span style="color:#000000"> !</span><span style="color:#0000ff">this</span><span style="color:#000000">.enfantsValide;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      },</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// attribut [enfantsInvalide]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// atributo [enfantsInvalide]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      enfantsValide() {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">return</span><span style="color:#000000"> Boolean(</span><span style="color:#0000ff">this</span><span style="color:#000000">.enfants.match(</span><span style="color:#a31515">/^\s*\d+\s*$/</span><span style="color:#000000">));</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    },</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// méthodes</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// métodos</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    methods: {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      doSomething() {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">// le nbre d&#x27;enfants est connu lorsque la validation a lieu</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">// el número de hijos se conoce cuando se realiza la validación</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        alert(</span><span style="color:#a31515">&quot;Nombre d&#x27;enfants : &quot;</span><span style="color:#000000"> + </span><span style="color:#0000ff">this</span><span style="color:#000000">.enfants);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
@@ -1056,80 +1058,81 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;/</span><span style="color:#800000">script</span><span style="color:#0000ff">&gt;</span></span></span>
 </code></pre></div>
 
-<p><strong>Salida visual</strong></p>
-<p><img src="images/1000000000000610000003F865A73DB8.png" width="388" height="254" style="width:10.269cm;height:6.722cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000610000003F865A73DB8.png" /></p>
-<p><img src="images/100000000000080C0000037C7B1E4A86.png" width="515" height="223" style="width:13.63cm;height:5.902cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000080C0000037C7B1E4A86.png" /></p>
+<p><strong>Representación visual</strong></p>
+<p><img src="images/1000000000000610000003F865A73DB8.png" width="388" height="254" style="width:10.269cm;height:6.72cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000610000003F865A73DB8.png" /></p>
+<p><img src="images/100000000000080C0000037C7B1E4A86.png" width="515" height="223" style="width:13.63cm;height:5.9cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000080C0000037C7B1E4A86.png" /></p>
 <p><strong>Comentarios</strong></p>
 <ul>
-  <li>líneas 4–32: la etiqueta &lt;b-form&gt; introduce un formulario Bootstrap;
+  <li>líneas 4-32: la etiqueta &lt;b-form&gt; introduce un formulario Bootstrap;
   </li>
   <li>línea 6: la etiqueta &lt;b-row&gt; introduce una fila en el formulario;
   </li>
-  <li>línea 7: la etiqueta &lt;b-col cols=’4’&gt; introduce una columna que abarca 4 columnas de Bootstrap;
+  <li>línea 7: la etiqueta &lt;b-col cols=’4’&gt; introduce una columna que ocupa 4 columnas de Bootstrap;
   </li>
-  <li>línea 8: la etiqueta &lt;b-card&gt; <b>[6] </b>introduce una tarjeta de Bootstrap, un área enmarcada por un borde;
+  <li>línea 8: la etiqueta &lt;b-card&gt; <b>[6] </b>introduce una tarjeta Bootstrap, un área enmarcada por un borde;
   </li>
-  <li>línea 9: la etiqueta &lt;b-form-group&gt; añade un grupo de elementos de formulario vinculados entre sí. Aquí, una etiqueta (el atributo<b> [label]</b>) <b>[1] </b>está vinculada a un campo de entrada (el atributo<b> [label-for]</b>). El valor de <b>[label-for] </b>es el valor del campo<b> [id] </b>(línea 12) del campo de entrada;
+  <li>línea 9: la etiqueta &lt;b-form-group&gt; introduce un grupo de elementos del formulario vinculados entre sí. Aquí, un texto (atributo <b>[label]</b>) <b>[1] </b>está vinculado a un campo de entrada (atributo <b>[label-for]</b>). El valor de <b>[label-for] </b>es el valor del campo <b>[id]</b>, línea 12, del campo de entrada;
   </li>
   <li>líneas 10-14: la etiqueta &lt;b-input&gt; <b>[2] </b>introduce un campo de entrada:
     <ul>
-      <li>línea 10: <b>[type=&#x27;text&#x27;] </b>indica que se puede escribir texto en el campo de entrada. Podríamos haber escrito <b>[type=&#x27;number&#x27;] </b>con restricciones <b>[min=&#x27;val1&#x27; max=&#x27;val2&#x27; step=&#x27;val3&#x27;]</b>, ya que esperamos un número de hijos. Hemos utilizado <b>[type=&#x27;text&#x27;] </b>para demostrar cómo validar una entrada;
+      <li>línea 10: <b>[type=’text’] </b>indica que se puede escribir texto en el campo de entrada. Se podría haber escrito <b>[type=’number’] </b>con restricciones <b>[min=’val1’ max=’val2’ step=’val3’], </b>ya que se espera un número de elementos secundarios. Se ha puesto <b>[type=’text’] </b>para mostrar cómo verificar la validez de una entrada;
       </li>
-      <li>línea 12: el atributo<b> [placeholder] [3] </b>establece el mensaje que se muestra en el campo de entrada hasta que el usuario introduzca algo;
+      <li>línea 12: el atributo <b>[placeholder] [3] </b>establece el mensaje que se muestra en el campo de entrada mientras el usuario no haya introducido nada;
       </li>
-      <li>línea 13: la directiva<b> [v-model] </b>vincula <b>bidireccionalmente </b>el valor introducido al atributo<b> [children]</b>, línea 42, del componente:
+      <li>línea 13: la directiva <b>[v-model] </b>asocia, de forma <b>bidireccional, </b>el valor introducido con el atributo <b>[enfants]</b>, línea 42, del componente:
         <ul>
-          <li>cuando cambia el valor introducido, el valor del atributo<b> [children] </b>también cambia;
+          <li>cuando cambia el valor introducido, también cambia el valor del atributo <b>[enfants]</b>;
           </li>
-          <li>cuando cambia el valor del atributo<b> [children]</b>, el valor introducido también cambia, es decir, cambia el contenido de <b>[2]</b>;
+          <li>cuando cambia el valor del atributo <b>[enfants]</b>, entonces el valor introducido también cambia, es decir, cambia el contenido de <b>[2]</b>;
           </li>
-          <li>Lo importante es comprender que, gracias al mecanismo descrito anteriormente, cuando el usuario hace clic en el botón<b> [Validate] [5]</b>, el atributo<b> [children] </b>de la línea 42 adopta el valor introducido en <b>[2]</b>;
+          <li>lo importante es comprender que, gracias al mecanismo anterior, cuando el usuario hace clic en el botón <b>[Valider] [5]</b>, el atributo <b>[enfants] </b>de la línea 42 toma como valor el valor introducido en <b>[2]</b>;
           </li>
         </ul>
       </li>
-      <li>Línea 14: La directiva<b> [v-bind] </b>establece un enlace entre un atributo de la etiqueta &lt;b-input&gt; —en este caso, el atributo<b> [state]</b>— y un atributo del componente —en este caso, <b>[enfantsValide] </b>en la línea 53. El atributo<b> [enfantsValide] </b>es único, ya que es una <b>función </b>que devuelve el valor del atributo. Este tipo de atributo se denomina atributo <b>computado</b>. Los atributos computados se encuentran en la propiedad<b> [computed]</b>, línea 47, del componente. Los atributos computados se utilizan de la misma manera que los atributos estáticos de la propiedad<b> [data]</b>: en la línea 14, no escribimos <b>[v-bind:state=’enfantsValide()’]</b>,<b> </b>sino <b>[v-bind:state=’enfantsValide’]</b>, <b>sin los paréntesis</b>. Por lo tanto, al leer la <b>[plantilla]</b>, es imposible distinguir un atributo <b>computado </b>de un atributo <b>estático</b>. Para ello, hay que examinar el código de script del componente;
+      <li>línea 14: la directiva <b>[v-bind] </b>establece un enlace entre, por un lado, un atributo de la etiqueta &lt;b-input&gt;, en este caso el atributo <b>[state]</b>, y un atributo del componente, en este caso <b>[enfantsValide]</b>, línea 53. El atributo <b>[enfantsValide] </b>es especial en el sentido de que es una <b>función </b>que devuelve el valor del atributo. A este tipo de atributo se le denomina «atributo <b>calculado</b>». Los atributos calculados se encuentran en la propiedad <b>[computed]</b>, línea 47, del componente. Los atributos calculados se utilizan de la misma manera que los atributos estáticos de la función <b>[data]</b>: en la línea 14 no se escribe <b>[v-bind:state=’enfantsValide()’]</b>, sino <b>[v-bind:state=’enfantsValide’]</b>, <b>sin paréntesis</b>. Además, al leer <b>[template]</b>, no se puede distinguir un atributo <b>calculado</b> de un atributo <b>estático</b>. Para ello, hay que consultar el código del script del componente;
       </li>
-      <li>Línea 14: El atributo<b> [state] </b>establece el estado válido/inválido del valor introducido: si <b>[enfantsValide] </b>devuelve <b>[true]</b>, el valor introducido se considera válido; de lo contrario, se considera inválido. La captura de pantalla anterior muestra el componente<b> [b-input] </b>cuando la función<b> [enfantsValide] </b>devuelve <b>[false]</b>;
+      <li>línea 14: el atributo <b>[state] </b>determinará el estado válido/inválido del valor introducido: si <b>[enfantsValide] </b>devuelve el valor <b>[true]</b>, el valor introducido se considera válido; en caso contrario, se considera inválido. La captura de pantalla anterior muestra el componente <b>[b-input] </b>cuando la función <b>[enfantsValide] </b>devuelve el valor <b>[false]</b>;
       </li>
-      <li>Línea 15: La etiqueta &lt;b-form-invalid-feedback&gt; <b>[4] </b>muestra un mensaje cuando la entrada en <b>[2] </b>no es válida. Su atributo <b>[:state=&#x27;childrenValid&#x27;] </b>es idéntico al atributo <b>[v-bind:state=&#x27;childrenValid&#x27;] </b>de la línea 14. La directiva<b> [v-bind] </b>puede omitirse, pero debe conservarse el símbolo <b>[:]</b>. Por lo tanto, el mensaje de error se muestra cuando el atributo<b> [childrenValid] </b>es <b>[false]</b>;
+      <li>línea 15: la etiqueta &lt;b-form-invalid-feedback&gt; <b>[4] </b>permite mostrar un mensaje cuando la entrada en <b>[2] </b>no es válida. Su atributo <b>[:state=’enfantsValide’] </b>es idéntico al atributo <b>[v-bind:state=’enfantsValide’] </b>de la línea 14. Se puede omitir la directiva <b>[v-bind], </b>pero hay que mantener el signo <b>[:]</b>. Por lo tanto, el mensaje de error aparece cuando el atributo <b>[enfantsValide] </b>es igual a <b>[false]</b>;
       </li>
-      <li>línea 16: fin del elemento &lt;b-group&gt;;
+      <li>línea 16: fin del grupo de elementos &lt;b-group&gt;;
       </li>
-      <li>línea 18: el botón<b> [5] </b>que validará la entrada:
+      <li>línea 18: el botón <b>[5] </b>que permitirá validar la entrada:
         <ul>
-          <li>será de color azul <b>[variant=&#x27;primary&#x27;]</b>;
+          <li>será de color azul <b>[variant=’primary’]</b>;
           </li>
-          <li><b>[:disabled=&quot;formInvalide&quot;]</b>: el atributo<b> [disabled] </b>habilita o deshabilita el botón. Este atributo está vinculado (v-bind) al atributo calculado <b>[formInvalide] </b>en la línea 49;
+          <li><b>[:disabled=&quot;formInvalide&quot;]</b>: el atributo <b>[disabled] </b>permite validar o invalidar el botón. Este atributo está vinculado (v-bind) al atributo calculado <b>[formInvalide] </b>de la línea 49;
           </li>
-          <li><b>[@click=&quot;doSomething&quot;]</b>: cuando el usuario haga clic en el botón, se ejecutará el método<b> [doSomething] </b>de la línea 59;
+          <li><b>[@click=&quot;doSomething&quot;]</b>: cuando el usuario haga clic en el botón, se ejecutará el método <b>[doSomething]</b>, línea 59;
           </li>
         </ul>
       </li>
-      <li>líneas 19–22: cierre de las distintas etiquetas abiertas;
+      <li>líneas 19-22: cierre de las diferentes etiquetas abiertas;
       </li>
-      <li>líneas 23–29: una nueva línea en la <b>[plantilla]</b>. <b>[class=’mt-3’] </b>significa <b>[margen (m) superior (t) igual a 3 espaciadores]</b>. <b>[spacer] </b>es una unidad de espaciado de Bootstrap. Esta clase crea el espaciado <b>[8] </b>de la captura de pantalla anterior. Sin esta clase, el área <b>[7] </b>queda alineada con las áreas <b>[1-6]</b>;
+      <li>líneas 23-29: una nueva línea en <b>[template]</b>. <b>[class=’mt-3’] </b>significa <b>[margin (m) top (t) égale à 3 spacers]</b>. <b>[spacer] </b>es una medida de espaciado de Bootstrap. Esta clase genera el espaciado <b>[8] </b>en la captura de pantalla anterior. Sin esta clase, el área <b>[7] </b>queda pegada al área <b>[1-6]</b>;
       </li>
-      <li>línea 24: una columna que abarca 4 columnas de Bootstrap;
+      <li>línea 24: una columna que ocupa 4 columnas de Bootstrap;
       </li>
-      <li>líneas 25–27: una alerta<b> [warning] </b>que muestra el valor del atributo estático <b>[children] </b>(línea 42). Dado que este atributo tiene un enlace bidireccional con el campo de entrada, tan pronto como el usuario lo modifica, el valor mostrado en la alerta también cambia;
+      <li>líneas 25-27: una alerta <b>[warning] </b>que muestra el valor del atributo estático <b>[enfants] </b>(línea 42). Dado que este atributo tiene un enlace bidireccional con el campo de entrada, en cuanto el usuario lo modifica, el valor mostrado en la alerta también cambia;
       </li>
-      <li>líneas 34–65: el código JavaScript del componente;
+      <li>líneas 34-65: el código jS del componente;
       </li>
       <li>línea 42: el único atributo estático del componente;
       </li>
       <li>líneas 47-56: los atributos calculados del componente;
       </li>
-      <li>líneas 53-55: la entrada se considera válida si es un número entero positivo, opcionalmente precedido o seguido de espacios;
+      <li>líneas 53-55: la entrada se considera válida si es un número entero positivo, eventualmente precedido o seguido de «espacios»;
       </li>
-      <li>líneas 49-51: el formulario se considera válido si el número de hijos introducido es válido. Por lo general, un formulario tiene varios campos y se considera válido si todos ellos son válidos;
+      <li>líneas 49-51: el formulario se considera válido si la entrada del número de hijos es válida. En general, un formulario tiene varias entradas y se considera válido si todas ellas son válidas;
       </li>
-      <li>líneas 58-63: los métodos del componente que responden a sus eventos. En este caso, solo hay un evento: el <b>[clic] </b>en el botón. Simplemente mostramos el valor introducido para demostrar que tenemos acceso a él;
+      <li>líneas 58-63: los métodos del componente que reaccionan a sus eventos. Aquí solo hay un evento: el <b>[click] </b>en el botón. Nos limitamos a mostrar el valor introducido para demostrar que tenemos acceso a él;
       </li>
     </ul>
   </li>
 </ul>
-<p><a id="refheadingtoc2479812728496130"></a></p>
-<h2 id="64-ejecutar-el-proyecto">6.4. <span style="color: #4f81bd">Ejecutar el proyecto</span></h2>
+
+<p><span id="refheadingtoc2479812728496130" name="refheadingtoc2479812728496130" class="odt-bookmark-anchor"></span></p>
+<h2 id="64-ejecucion-del-proyecto">6.4. <span style="color: #4f81bd">Ejecución del proyecto</span></h2>
 <p>Modificamos el archivo <strong>[package.json]</strong> y ejecutamos el proyecto:</p>
 <p><img src="images/100000000000071700000277ADBDFF0B.png" width="545" height="189" style="width:14.409cm;height:5.009cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000071700000277ADBDFF0B.png" /></p>
 

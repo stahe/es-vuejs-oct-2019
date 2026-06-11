@@ -12,13 +12,13 @@
         <meta name="author" content="Serge Tahé">
       
       
-        <link rel="canonical" href="https://stahe.github.io/es-vuejs-oct-2019/proyecto-vuejs-09-uso-de-un-complemento-eventbus.html">
+        <link rel="canonical" href="https://stahe.github.io/es-vuejs-oct-2019/proyecto-vuejs-09-uso-de-un-plugin-eventbus.html">
       
       
         <link rel="prev" href="proyecto-vuejs-08-eventos-independientes-de-la-jerarquia-de-componentes-ciclo-de-vida-de-los-componentes.html">
       
       
-        <link rel="next" href="proyecto-vuejs-10-plugin-dao-solicitudes-http-asincronas.html">
+        <link rel="next" href="proyecto-vuejs-10-plugin-dao-solicitudes-asincronas-http.html">
       
       
         
@@ -29,7 +29,7 @@
     
     
       
-        <title>11. Proyecto [vuejs-09]: Uso de un complemento [eventBus] - Una introducción al marco Vue.js a través de ejemplos</title>
+        <title>11. Proyecto [vuejs-09]: uso de un plugin [eventBus] - Una introducción al marco Vue.js a través de ejemplos</title>
       
     
     
@@ -56,6 +56,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -92,7 +94,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#11-proyecto-vuejs-09-uso-de-un-complemento-eventbus" class="md-skip">
+        <a href="#11-proyecto-vuejs-09-uso-de-un-plugin-eventbus" class="md-skip">
           Skip to content
         </a>
       
@@ -128,7 +130,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              11. Proyecto [vuejs-09]: Uso de un complemento [eventBus]
+              11. Proyecto [vuejs-09]: uso de un plugin [eventBus]
             
           </span>
         </div>
@@ -330,14 +332,14 @@
   
   
     <li class="md-nav__item">
-      <a href="configuracion-de-un-entorno-de-desarrollo.html" class="md-nav__link">
+      <a href="creacion-de-un-entorno-de-trabajo.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    2. Configuración de un entorno de desarrollo
+    2. Creación de un entorno de trabajo
   
 
     
@@ -357,14 +359,14 @@
   
   
     <li class="md-nav__item">
-      <a href="proyecto-vuejs-01-conceptos-basicos.html" class="md-nav__link">
+      <a href="proyecto-vuejs-01-los-fundamentos.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    3. Proyecto [vuejs-01]: Conceptos básicos
+    3. proyecto [vuejs-01]: los fundamentos
   
 
     
@@ -384,14 +386,14 @@
   
   
     <li class="md-nav__item">
-      <a href="proyecto-vuejs-02-uso-del-marco-css-bootstrap.html" class="md-nav__link">
+      <a href="proyecto-vuejs-02-uso-del-framework-bootstrap.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4. Proyecto [vuejs-02]: Uso del marco CSS Bootstrap
+    4. Proyecto [vuejs-02]: uso del framework Bootstrap
   
 
     
@@ -418,7 +420,7 @@
   <span class="md-ellipsis">
     
   
-    5. Proyecto [vuejs-03]: Gestión de eventos
+    5. Proyecto [vuejs-03]: gestión de eventos
   
 
     
@@ -438,14 +440,14 @@
   
   
     <li class="md-nav__item">
-      <a href="proyecto-vuejs-04-directivas-v-model-v-bind-propiedades-calculadas-formulario-de-entrada.html" class="md-nav__link">
+      <a href="proyecto-vuejs-04-directivas-v-model-v-bind-atributos-calculados-formulario-de-entrada.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    6. proyecto [vuejs-04]: directivas [v-model, v-bind], propiedades calculadas, formulario de entrada
+    6. proyecto [vuejs-04]: directivas [v-model, v-bind], atributos calculados, formulario de entrada
   
 
     
@@ -472,7 +474,7 @@
   <span class="md-ellipsis">
     
   
-    7. Proyecto [vuejs-05]: directiva [v-for]
+    7. proyecto [vuejs-05]: directiva [v-for]
   
 
     
@@ -492,14 +494,14 @@
   
   
     <li class="md-nav__item">
-      <a href="proyecto-vuejs-06-diseno-de-una-vista-con-slots.html" class="md-nav__link">
+      <a href="proyecto-vuejs-06-diseno-de-una-vista-con-ranuras.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    8. proyecto [vuejs-06]: diseño de una vista con slots
+    8. proyecto [vuejs-06]: diseño de una vista con ranuras
   
 
     
@@ -526,7 +528,7 @@
   <span class="md-ellipsis">
     
   
-    9. proyecto [vuejs-07]: propagación de eventos en la jerarquía de componentes
+    9. Proyecto [vuejs-07]: propagación de eventos en la jerarquía de componentes
   
 
     
@@ -553,7 +555,7 @@
   <span class="md-ellipsis">
     
   
-    10. Proyecto [vuejs-08]: Eventos independientes de la jerarquía de componentes, ciclo de vida de los componentes
+    10. Proyecto [vuejs-08]: eventos independientes de la jerarquía de componentes, ciclo de vida de los componentes
   
 
     
@@ -589,7 +591,7 @@
   <span class="md-ellipsis">
     
   
-    11. Proyecto [vuejs-09]: Uso de un complemento [eventBus]
+    11. Proyecto [vuejs-09]: uso de un plugin [eventBus]
   
 
     
@@ -600,14 +602,14 @@
           <span class="md-nav__icon md-icon"></span>
         </label>
       
-      <a href="proyecto-vuejs-09-uso-de-un-complemento-eventbus.html" class="md-nav__link md-nav__link--active">
+      <a href="proyecto-vuejs-09-uso-de-un-plugin-eventbus.html" class="md-nav__link md-nav__link--active">
         
   
   
   <span class="md-ellipsis">
     
   
-    11. Proyecto [vuejs-09]: Uso de un complemento [eventBus]
+    11. Proyecto [vuejs-09]: uso de un plugin [eventBus]
   
 
     
@@ -633,10 +635,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#111-el-complemento-pluginsevent-bus" class="md-nav__link">
+  <a href="#111-el-plugin-pluginsevent-bus" class="md-nav__link">
     <span class="md-ellipsis">
       
-        11.1. El complemento [./plugins/event-bus]
+        11.1. El plugin [./plugins/event-bus]
       
     </span>
   </a>
@@ -724,14 +726,14 @@
   
   
     <li class="md-nav__item">
-      <a href="proyecto-vuejs-10-plugin-dao-solicitudes-http-asincronas.html" class="md-nav__link">
+      <a href="proyecto-vuejs-10-plugin-dao-solicitudes-asincronas-http.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    12. Proyecto [vuejs-10]: plugin [dao], solicitudes HTTP asíncronas
+    12. Proyecto [vuejs-10]: plugin [dao], solicitudes asíncronas HTTP
   
 
     
@@ -805,14 +807,14 @@
   
   
     <li class="md-nav__item">
-      <a href="proyecto-vuejs-13-actualizacion-de-un-componente-mediante-una-sesion.html" class="md-nav__link">
+      <a href="proyecto-vuejs-13-actualizacion-de-un-componente-uso-de-una-sesion.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    15. Proyecto [vuejs-13]: Actualización de un componente mediante una sesión
+    15. proyecto [vuejs-13]: actualización de un componente, uso de una sesión
   
 
     
@@ -839,7 +841,7 @@
   <span class="md-ellipsis">
     
   
-    16. Proyecto [vuejs-14]: Hacer que la sesión sea reactiva
+    16. Proyecto [vuejs-14]: hacer que la sesión sea reactiva
   
 
     
@@ -866,7 +868,7 @@
   <span class="md-ellipsis">
     
   
-    17. Proyecto [vuejs-15]: Uso del complemento [Vuex]
+    17. Proyecto [vuejs-15]: uso del complemento [Vuex]
   
 
     
@@ -913,14 +915,14 @@
   
   
     <li class="md-nav__item">
-      <a href="mejoras-en-el-cliente-de-vuejs.html" class="md-nav__link">
+      <a href="mejoras-del-cliente-vuejs.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    19. Mejoras en el cliente de Vue.js
+    19. Mejoras del cliente Vue.js
   
 
     
@@ -977,12 +979,12 @@
 
 
 
-<p><a id="refheadingtoc2480332728496130"></a></p>
-<h1 id="11-proyecto-vuejs-09-uso-de-un-complemento-eventbus">11. <span style="color: #365f91"><strong>Proyecto</strong> [vuejs-09]<strong>: Uso de un complemento</strong> [eventBus]</span></h1>
-<p>El proyecto <strong>[vuejs-09]</strong> es idéntico al proyecto <strong>[vuejs-08],</strong> salvo que introduce el concepto de complemento. La estructura de directorios del proyecto es la siguiente:</p>
-<p><img src="images/10000000000001650000021767474659.png" width="125" height="188" style="width:3.313cm;height:4.965cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001650000021767474659.png" /></p>
-<p><a id="refheadingtoc2480352728496130"></a></p>
-<h2 id="111-el-complemento-pluginsevent-bus">11.1. <span style="color: #4f81bd">El complemento [./plugins/event-bus]</span></h2>
+<p><span id="refheadingtoc2480332728496130" name="refheadingtoc2480332728496130" class="odt-bookmark-anchor"></span></p>
+<h1 id="11-proyecto-vuejs-09-uso-de-un-plugin-eventbus">11. <span style="color: #365f91"><strong>Proyecto</strong> [vuejs-09]<strong>: uso de un plugin</strong> [eventBus]</span></h1>
+<p>El proyecto <strong>[vuejs-09]</strong> es idéntico al proyecto <strong>[vuejs-08]</strong>, salvo que introduce el concepto de plugin. La estructura del proyecto es la siguiente:</p>
+<p><img src="images/10000000000001650000021767474659.png" width="125" height="187" style="width:3.313cm;height:4.949cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001650000021767474659.png" /></p>
+<p><span id="refheadingtoc2480352728496130" name="refheadingtoc2480352728496130" class="odt-bookmark-anchor"></span></p>
+<h2 id="111-el-plugin-pluginsevent-bus">11.1. <span style="color: #4f81bd">El plugin [./plugins/event-bus]</span></h2>
 <p>El script <strong>[./event-bus.js]</strong> sigue siendo el mismo que en el ejemplo anterior:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> Vue </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#a31515">&#x27;vue&#x27;</span><span style="color:#000000">;</span></span></span>
@@ -990,13 +992,13 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">export</span><span style="color:#000000"> </span><span style="color:#0000ff">default</span><span style="color:#000000"> eventBus;</span></span></span>
 </code></pre></div>
 
-<p>El complemento <strong>[./plugins/event-bus.js]</strong> es el siguiente:</p>
+<p>El plugin <strong>[./plugins/event-bus.js]</strong> es el siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">export</span><span style="color:#000000"> </span><span style="color:#0000ff">default</span><span style="color:#000000"> {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  install(Vue, eventBus) {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// ajoute une propriété [$eventBus] à la classe Vue</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// añade una propiedad [$eventBus] a la clase Vue</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    Object.defineProperty(Vue.prototype, </span><span style="color:#a31515">&#x27;$eventBus&#x27;</span><span style="color:#000000">, {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// lorsque Vue.$eventBus est référencé, on rend le 2ième paramètre [eventBus]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// cuando se hace referencia a Vue.$eventBus, se devuelve el segundo parámetro [eventBus]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      get: () =&gt; eventBus,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    })</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
@@ -1005,66 +1007,68 @@
 
 <p><strong>Comentarios</strong></p>
 <ul>
-  <li>Un complemento<b> [Vue] </b>es un objeto con una función<b> [install] </b>(línea 2). Esta función se invoca automáticamente cuando un código declara el uso del complemento;
+  <li>un plugin <b>[Vue] </b>es un objeto que tiene una función <b>[install] </b>(línea 2). Esta se llamará automáticamente cuando un código declare el uso del plugin;
   </li>
-  <li>líneas 1–9: el objeto exportado por el script;
+  <li>líneas 1-9: el objeto exportado por el script;
   </li>
-  <li>línea 2: la función<b> [install] </b>toma aquí dos parámetros:
+  <li>línea 2: la función <b>[install] </b>acepta aquí dos parámetros:
     <ul>
-      <li><b>[Vue]</b>: la función obtenida mediante la instrucción<b> [import Vue from ‘Vue’]</b>. Se puede considerar como una clase;
+      <li><b>[Vue]</b>: la función obtenida mediante la instrucción <b>[import Vue from ‘Vue’]</b>. Puede asimilarse a una clase;
       </li>
-      <li><b>[eventBus]</b>: el objeto exportado por el script<b> [./event-bus]</b>;
+      <li><b>[eventBus]</b>: el objeto exportado por el script <b>[./event-bus]</b>;
       </li>
     </ul>
   </li>
-  <li>líneas 4–7: modifican la definición (conocida como prototipo) de la función<b> [Vue] </b>añadiéndole la propiedad<b> [$eventBus]</b>. Si pensamos en términos <b>de [class]</b>, la propiedad<b> [$eventBus] </b>se añade a la clase<b> [Vue]</b>. Por lo tanto, los componentes que sean instancias de <b>[Vue] </b>tendrán acceso a esta nueva propiedad;
+  <li>líneas 4-7: modifican la definición (lo que se denomina el prototipo) de la función <b>[Vue] </b>añadiéndole la propiedad <b>[$eventBus]</b>. Si lo analizamos con el término <b>[classe]</b>, la propiedad <b>[$eventBus] </b>se añade a la clase <b>[Vue]</b>. Por lo tanto, los componentes que son instancias de <b>[Vue] </b>tendrán acceso a esta nueva propiedad;
   </li>
-  <li>La línea 6 indica que, cuando hagamos referencia a la propiedad <b>[Vue].$eventBus</b>, obtendremos el parámetro<b> [eventBus] </b>de la línea 2. Veremos un poco más adelante que este segundo parámetro será el objeto<b> [eventBus] </b>exportado por el script<b> [./event-bus.js]</b>. Así pues, en definitiva, cuando un componente C utilice la expresión <b>[C.$eventBus]</b>, hará referencia al objeto<b> [eventBus] </b>exportado por el script<b> [./event-bus.js]</b>. Esto le ahorrará tener que importar el script<b> [./event-bus.js]</b>. Ese es el objetivo del plugin: simplificar el acceso al objeto<b> [eventBus] </b>exportado por el script<b> [./event-bus.js]</b>;
+  <li>la línea 6 indica que, al hacer referencia a la propiedad <b>[Vue].$eventBus</b>, se obtendrá el parámetro <b>[eventBus] </b>de la línea 2. Veremos más adelante que este segundo parámetro será el objeto <b>[eventBus] </b>exportado por el script <b>[./event-bus.js]</b>. Así pues, al final, cuando un componente C utilice la expresión <b>[C.$eventBus]</b>, hará referencia al objeto <b>[eventBus] </b>exportado por el script <b>[./event-bus.js]</b>. Esto le evitará tener que importar el script <b>[./event-bus.js]</b>. Ahí radica el interés del plugin: simplificar el acceso al objeto <b>[eventBus] </b>exportado por el script <b>[./event-bus.js]</b>;
   </li>
-  <li>Ten en cuenta que el plugin no tiene por qué llamarse <b>[event-bus.js]</b>. Podría haberse llamado <b>[plugin-event-bus], </b>por ejemplo;
+  <li>Cabe señalar que el plugin no tiene por qué llamarse a sí mismo <b>[event-bus.js]</b>. Se podría haber llamado <b>[plugin-event-bus], </b>por ejemplo;
   </li>
-  <li>Ten en cuenta también que el símbolo $ en <b>[$eventBus] </b>es una convención utilizada para denotar propiedades de<b> [Vue] </b>que se han añadido a través de complementos. No es obligatorio seguir esta convención. En este texto, la seguiremos;
+  <li>cabe señalar también que el término $ en <b>[$eventBus] </b>es una convención para designar las propiedades de <b>[Vue] </b>que se han añadido mediante complementos. No es obligatorio seguir esta convención. En este texto, la seguiremos;
   </li>
 </ul>
-<p><a id="refheadingtoc2480372728496130"></a></p>
+
+<p><span id="refheadingtoc2480372728496130" name="refheadingtoc2480372728496130" class="odt-bookmark-anchor"></span></p>
 <h2 id="112-el-script-principal-mainjs">11.2. <span style="color: #4f81bd"><strong>El script principal</strong> [main.js]</span></h2>
 <p>El script <strong>[./plugins/event-bus.js]</strong> define un plugin para el framework <strong>[Vue.js]</strong>. Este plugin aún no se utiliza, solo está definido. Es el script <strong>[main.js]</strong> el que lo activa:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content">// imports</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// importaciones</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> Vue </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#a31515">&#x27;vue&#x27;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> App </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#a31515">&#x27;./App.vue&#x27;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">// plugins</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> BootstrapVue </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#a31515">&#x27;bootstrap-vue&#x27;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Vue.use(BootstrapVue);</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">// bootstrap</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#a31515">&#x27;bootstrap/dist/css/bootstrap.css&#x27;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#a31515">&#x27;bootstrap-vue/dist/bootstrap-vue.css&#x27;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">// eventbus</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> eventBus </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#a31515">&#x27;./event-bus&#x27;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> PluginEventBus </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#a31515">&#x27;./plugins/event-bus&#x27;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Vue.use(PluginEventBus, eventBus);</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// configuration</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// configuración</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">Vue.config.productionTip = </span><span style="color:#0000ff">false</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">// instanciation projet [App]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// instanciación del proyecto [App]</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">new</span><span style="color:#000000"> Vue({</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  render: h =&gt; h(App),</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">}).$mount(</span><span style="color:#a31515">&#x27;#app&#x27;</span><span style="color:#000000">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">}).$mount(&#x27;#app&#x27;)</span></span>
 </code></pre></div>
 
 <p><strong>Comentarios</strong></p>
 <ul>
-  <li>Las líneas 14–16 activan el plugin<b> [PluginEventBus]</b>. Después de la línea 16, todas las instancias de la clase (función) <b>[Vue] </b>tienen la propiedad<b> [$eventBus]</b>, que apunta al mismo objeto exportado por el script<b> [./event-bus.js]</b>. Esto será así para todos los componentes del proyecto;
+  <li>las líneas 14-16 activan el complemento <b>[PluginEventBus]</b>. Después de la línea 16, todas las instancias de la clase (función) <b>[Vue] </b>poseen la propiedad <b>[$eventBus], </b>que apunta, para cada una de ellas, al mismo objeto exportado por el script <b>[./event-bus.js]</b>. Este será el caso para cada uno de los componentes del proyecto;
   </li>
 </ul>
-<p><a id="refheadingtoc2480392728496130"></a></p>
+
+<p><span id="refheadingtoc2480392728496130" name="refheadingtoc2480392728496130" class="odt-bookmark-anchor"></span></p>
 <h2 id="113-la-vista-principal-app">11.3. <span style="color: #4f81bd"><strong>La vista principal</strong> [App]</span></h2>
 <p>La vista principal <strong>[App]</strong> sigue siendo la misma que en el proyecto anterior.</p>
-<p><a id="refheadingtoc2480412728496130"></a></p>
+<p><span id="refheadingtoc2480412728496130" name="refheadingtoc2480412728496130" class="odt-bookmark-anchor"></span></p>
 <h2 id="114-el-componente-component1">11.4. <span style="color: #4f81bd"><strong>El componente</strong> [Component1]</span></h2>
 <p>El componente <strong>[Component1]</strong> utiliza ahora su propiedad <strong>[$eventBus]</strong> para escuchar el evento <strong>[someEvent]</strong>:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
@@ -1077,29 +1081,29 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">&lt;/</span><span style="color:#800000">b-col</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">&lt;/</span><span style="color:#800000">b-row</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;/</span><span style="color:#800000">template</span><span style="color:#0000ff">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span><span style="color:#800000">script</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">export</span><span style="color:#000000"> </span><span style="color:#0000ff">default</span><span style="color:#000000"> {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    name: </span><span style="color:#a31515">&quot;component1&quot;</span><span style="color:#000000">,</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// component status</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// estado del componente</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    data() {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#0000ff">return</span><span style="color:#000000"> {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        data: </span><span style="color:#a31515">&quot;&quot;</span><span style="color:#000000">,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        showMsg: </span><span style="color:#0000ff">false</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      };</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    },</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// event management methods</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// métodos de gestión de eventos</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    methods: {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// evt management [someEvent]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// gestión del evento [someEvent]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      doSomething(data) {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">this</span><span style="color:#000000">.data = data;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">this</span><span style="color:#000000">.showMsg = </span><span style="color:#0000ff">true</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    },</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// component lifecycle management</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// évt [created] - the component has been created</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// gestión del ciclo de vida del componente</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// evento [created]: se ha creado el componente</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    created() {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// listen to event [someEvent]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">      <span style="color:#000000">// escucha del evento [someEvent]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#0000ff">this</span><span style="color:#000000">.$eventBus.$on(</span><span style="color:#a31515">&quot;someEvent&quot;</span><span style="color:#000000">, </span><span style="color:#0000ff">this</span><span style="color:#000000">.doSomething);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  };</span></span>
@@ -1108,12 +1112,13 @@
 
 <p><strong>Comentarios</strong></p>
 <ul>
-  <li>Línea 33, uso de la propiedad<b> [this.$eventBus] </b>del componente. Ten en cuenta también que el script de la línea 11 ya no importa el script<b> [./event-bus.js]</b>;
+  <li>línea 33, uso de la propiedad <b>[this.$eventBus] </b>del componente. Cabe destacar además que el script de la línea 11 ya no importa el script <b>[./event-bus.js]</b>;
   </li>
 </ul>
-<p><a id="refheadingtoc2480432728496130"></a></p>
+
+<p><span id="refheadingtoc2480432728496130" name="refheadingtoc2480432728496130" class="odt-bookmark-anchor"></span></p>
 <h2 id="115-el-componente-component2">11.5. <span style="color: #4f81bd"><strong>El componente</strong> [Component2]</span></h2>
-<p>El componente <strong>[Component2]</strong> ahora utiliza su propiedad <strong>[$eventBus]</strong> para emitir el evento <strong>[someEvent]</strong>:</p>
+<p>El componente <strong>[Component2]</strong> utiliza ahora su propiedad <strong>[$eventBus]</strong> para emitir el evento <strong>[someEvent]</strong>:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span><span style="color:#800000">template</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">&lt;</span><span style="color:#800000">div</span><span style="color:#0000ff">&gt;</span></span></span>
@@ -1124,7 +1129,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">&lt;</span><span style="color:#800000">script</span><span style="color:#0000ff">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">export</span><span style="color:#000000"> </span><span style="color:#0000ff">default</span><span style="color:#000000"> {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    name: </span><span style="color:#a31515">&quot;component2&quot;</span><span style="color:#000000">,</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// méthodes de gestion des évts</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// métodos de gestión de eventos</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    methods: {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      createEvent() {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">this</span><span style="color:#000000">.$eventBus.$emit(</span><span style="color:#a31515">&quot;someEvent&quot;</span><span style="color:#000000">, { x: 2, y: 4 })</span></span></span>
@@ -1136,16 +1141,17 @@
 
 <p><strong>Comentarios</strong></p>
 <ul>
-  <li>Línea 13: Uso de la propiedad<b> [this.$eventBus] </b>del componente. Tenga en cuenta también que el script de la línea 7 ya no importa el script<b> [./event-bus.js]</b>;
+  <li>línea 13, uso de la propiedad <b>[this.$eventBus] </b>del componente. Cabe destacar además que el script de la línea 7 ya no importa el script <b>[./event-bus.js]</b>;
   </li>
 </ul>
-<p><a id="refheadingtoc2480452728496130"></a></p>
+
+<p><span id="refheadingtoc2480452728496130" name="refheadingtoc2480452728496130" class="odt-bookmark-anchor"></span></p>
 <h2 id="116-componente-component3">11.6. <span style="color: #4f81bd">Componente [Component3]</span></h2>
-<p>El componente <strong>[Component3]</strong> tiene el mismo código que <strong>[Component1]</strong>. También escucha el evento <strong>[someEvent]</strong>.</p>
-<p><a id="refheadingtoc2480472728496130"></a></p>
+<p>El componente <strong>[Component3]</strong> tiene el mismo código que <strong>[Component1]</strong>. Este también escucha el evento <strong>[someEvent]</strong>.</p>
+<p><span id="refheadingtoc2480472728496130" name="refheadingtoc2480472728496130" class="odt-bookmark-anchor"></span></p>
 <h2 id="117-ejecucion-del-proyecto">11.7. <span style="color: #4f81bd">Ejecución del proyecto</span></h2>
-<p><img src="images/10000000000006FC0000023FBFF22C19.png" width="536" height="172" style="width:14.19cm;height:4.563cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000006FC0000023FBFF22C19.png" /></p>
-<p>Obtenemos los mismos resultados que en el proyecto anterior.</p>
+<p><img src="images/10000000000006FC0000023FBFF22C19.png" width="536" height="172" style="width:14.19cm;height:4.56cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000006FC0000023FBFF22C19.png" /></p>
+<p>Se obtienen los mismos resultados que en el proyecto anterior.</p>
 
 
 
